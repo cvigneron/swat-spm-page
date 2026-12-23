@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# Firebase local cache and logs (not source)
+.firebase/
+firebase-debug.log*
+ui-debug.log*
+
+# Dependencies and archives
+node_modules/
+*.zip
+
+# Claude Code local config
+.claude/

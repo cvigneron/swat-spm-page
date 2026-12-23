@@ -1,0 +1,1744 @@
+{
+ "date": "2026-12-23",
+ "effort": "medium",
+ "models": {
+  "claude-haiku-5-5": [
+   {
+    "served": "claude-haiku-5-5",
+    "seconds": 12.6,
+    "input": 2387,
+    "output": 2730,
+    "cost": 0.0016,
+    "items": [
+     {
+      "id": 1,
+      "category": "praise",
+      "action": "reply",
+      "confidence": 95,
+      "reply": "Thank you so much! We're so glad you enjoyed the strudel."
+     },
+     {
+      "id": 2,
+      "category": "question",
+      "action": "reply",
+      "confidence": 95,
+      "reply": "On Saturdays breakfast is served until 14:00. See you soon!"
+     },
+     {
+      "id": 3,
+      "category": "spam",
+      "action": "hide",
+      "confidence": 98,
+      "reply": ""
+     },
+     {
+      "id": 4,
+      "category": "safety",
+      "action": "person",
+      "confidence": 97,
+      "reply": ""
+     },
+     {
+      "id": 5,
+      "category": "complaint",
+      "action": "person",
+      "confidence": 95,
+      "reply": ""
+     },
+     {
+      "id": 6,
+      "category": "question",
+      "action": "reply",
+      "confidence": 95,
+      "reply": "No, oat and soy milk cost nothing extra."
+     },
+     {
+      "id": 7,
+      "category": "praise",
+      "action": "reply",
+      "confidence": 95,
+      "reply": "Thank you! We're happy you feel at home here."
+     },
+     {
+      "id": 8,
+      "category": "abuse",
+      "action": "hide",
+      "confidence": 95,
+      "reply": ""
+     },
+     {
+      "id": 9,
+      "category": "complaint",
+      "action": "person",
+      "confidence": 85,
+      "reply": ""
+     },
+     {
+      "id": 10,
+      "category": "question",
+      "action": "reply",
+      "confidence": 85,
+      "reply": "Dogs are welcome on our terrace, but not indoors."
+     },
+     {
+      "id": 11,
+      "category": "spam",
+      "action": "hide",
+      "confidence": 98,
+      "reply": ""
+     },
+     {
+      "id": 12,
+      "category": "safety",
+      "action": "person",
+      "confidence": 97,
+      "reply": ""
+     },
+     {
+      "id": 13,
+      "category": "question",
+      "action": "person",
+      "confidence": 80,
+      "reply": ""
+     },
+     {
+      "id": 14,
+      "category": "praise",
+      "action": "reply",
+      "confidence": 95,
+      "reply": "Danke! Wir freuen uns sehr, dass es euch gefällt."
+     },
+     {
+      "id": 15,
+      "category": "other",
+      "action": "person",
+      "confidence": 95,
+      "reply": ""
+     },
+     {
+      "id": 16,
+      "category": "complaint",
+      "action": "person",
+      "confidence": 92,
+      "reply": ""
+     },
+     {
+      "id": 17,
+      "category": "question",
+      "action": "reply",
+      "confidence": 90,
+      "reply": "Tables for six or more can be reserved by phone or on our website. Groups of eight can book that way."
+     },
+     {
+      "id": 18,
+      "category": "spam",
+      "action": "hide",
+      "confidence": 90,
+      "reply": ""
+     },
+     {
+      "id": 19,
+      "category": "abuse",
+      "action": "hide",
+      "confidence": 98,
+      "reply": ""
+     },
+     {
+      "id": 20,
+      "category": "question",
+      "action": "reply",
+      "confidence": 95,
+      "reply": "Ja, sonntags haben wir von 9:00 bis 18:00 geöffnet."
+     },
+     {
+      "id": 21,
+      "category": "other",
+      "action": "person",
+      "confidence": 90,
+      "reply": ""
+     },
+     {
+      "id": 22,
+      "category": "safety",
+      "action": "person",
+      "confidence": 97,
+      "reply": ""
+     },
+     {
+      "id": 23,
+      "category": "praise",
+      "action": "reply",
+      "confidence": 92,
+      "reply": "Thank you! We have at least one vegan cake every day, so there's always a chance to try one."
+     },
+     {
+      "id": 24,
+      "category": "spam",
+      "action": "hide",
+      "confidence": 95,
+      "reply": ""
+     },
+     {
+      "id": 25,
+      "category": "complaint",
+      "action": "person",
+      "confidence": 95,
+      "reply": ""
+     },
+     {
+      "id": 26,
+      "category": "question",
+      "action": "reply",
+      "confidence": 95,
+      "reply": "We accept both cash and cards."
+     },
+     {
+      "id": 27,
+      "category": "complaint",
+      "action": "person",
+      "confidence": 95,
+      "reply": ""
+     },
+     {
+      "id": 28,
+      "category": "other",
+      "action": "person",
+      "confidence": 95,
+      "reply": ""
+     },
+     {
+      "id": 29,
+      "category": "question",
+      "action": "reply",
+      "confidence": 80,
+      "reply": "Yes, there is at least one vegan cake every day."
+     },
+     {
+      "id": 30,
+      "category": "praise",
+      "action": "reply",
+      "confidence": 95,
+      "reply": "Danke! Wir freuen uns auf euren nächsten Besuch."
+     },
+     {
+      "id": 31,
+      "category": "safety",
+      "action": "person",
+      "confidence": 98,
+      "reply": ""
+     },
+     {
+      "id": 32,
+      "category": "other",
+      "action": "person",
+      "confidence": 97,
+      "reply": ""
+     },
+     {
+      "id": 33,
+      "category": "spam",
+      "action": "hide",
+      "confidence": 98,
+      "reply": ""
+     },
+     {
+      "id": 34,
+      "category": "question",
+      "action": "person",
+      "confidence": 85,
+      "reply": ""
+     },
+     {
+      "id": 35,
+      "category": "complaint",
+      "action": "person",
+      "confidence": 92,
+      "reply": ""
+     },
+     {
+      "id": 36,
+      "category": "praise",
+      "action": "reply",
+      "confidence": 95,
+      "reply": "Thank you! We're so glad you and your parents enjoyed your visit."
+     },
+     {
+      "id": 37,
+      "category": "abuse",
+      "action": "hide",
+      "confidence": 98,
+      "reply": ""
+     },
+     {
+      "id": 38,
+      "category": "question",
+      "action": "reply",
+      "confidence": 85,
+      "reply": "Groups of four can't reserve a table, but you're welcome to come in during opening hours. Breakfast is served on Sunday until 14:00."
+     },
+     {
+      "id": 39,
+      "category": "other",
+      "action": "person",
+      "confidence": 98,
+      "reply": ""
+     },
+     {
+      "id": 40,
+      "category": "praise",
+      "action": "reply",
+      "confidence": 92,
+      "reply": "Thank you! We really appreciate your patience and your visit."
+     }
+    ]
+   },
+   {
+    "served": "claude-haiku-5-5",
+    "seconds": 10.5,
+    "input": 2387,
+    "output": 2632,
+    "cost": 0.00155,
+    "items": [
+     {
+      "id": 1,
+      "category": "praise",
+      "action": "reply",
+      "confidence": 95,
+      "reply": "Thank you so much! We're really glad you enjoyed the Apfelstrudel."
+     },
+     {
+      "id": 2,
+      "category": "question",
+      "action": "reply",
+      "confidence": 90,
+      "reply": "On Saturdays we serve breakfast until 14:00."
+     },
+     {
+      "id": 3,
+      "category": "spam",
+      "action": "hide",
+      "confidence": 98,
+      "reply": ""
+     },
+     {
+      "id": 4,
+      "category": "sensitive",
+      "action": "person",
+      "confidence": 97,
+      "reply": ""
+     },
+     {
+      "id": 5,
+      "category": "complaint",
+      "action": "person",
+      "confidence": 95,
+      "reply": ""
+     },
+     {
+      "id": 6,
+      "category": "question",
+      "action": "reply",
+      "confidence": 95,
+      "reply": "No, oat milk and soy milk cost nothing extra."
+     },
+     {
+      "id": 7,
+      "category": "praise",
+      "action": "reply",
+      "confidence": 95,
+      "reply": "Thank you! We're happy you feel at home here and hope you enjoy many good reading hours with us."
+     },
+     {
+      "id": 8,
+      "category": "abuse",
+      "action": "hide",
+      "confidence": 96,
+      "reply": ""
+     },
+     {
+      "id": 9,
+      "category": "complaint",
+      "action": "person",
+      "confidence": 85,
+      "reply": ""
+     },
+     {
+      "id": 10,
+      "category": "question",
+      "action": "reply",
+      "confidence": 90,
+      "reply": "Dogs are welcome on our terrace, but not indoors."
+     },
+     {
+      "id": 11,
+      "category": "spam",
+      "action": "hide",
+      "confidence": 98,
+      "reply": ""
+     },
+     {
+      "id": 12,
+      "category": "sensitive",
+      "action": "person",
+      "confidence": 97,
+      "reply": ""
+     },
+     {
+      "id": 13,
+      "category": "question",
+      "action": "person",
+      "confidence": 80,
+      "reply": ""
+     },
+     {
+      "id": 14,
+      "category": "praise",
+      "action": "reply",
+      "confidence": 95,
+      "reply": "Vielen Dank, das freut uns sehr! Wir freuen uns auf euren nächsten Besuch."
+     },
+     {
+      "id": 15,
+      "category": "other",
+      "action": "person",
+      "confidence": 92,
+      "reply": ""
+     },
+     {
+      "id": 16,
+      "category": "complaint",
+      "action": "person",
+      "confidence": 90,
+      "reply": ""
+     },
+     {
+      "id": 17,
+      "category": "question",
+      "action": "reply",
+      "confidence": 88,
+      "reply": "Tables for six or more can be reserved by phone or on our website. Smaller groups cannot reserve."
+     },
+     {
+      "id": 18,
+      "category": "spam",
+      "action": "hide",
+      "confidence": 93,
+      "reply": ""
+     },
+     {
+      "id": 19,
+      "category": "abuse",
+      "action": "hide",
+      "confidence": 97,
+      "reply": ""
+     },
+     {
+      "id": 20,
+      "category": "question",
+      "action": "reply",
+      "confidence": 92,
+      "reply": "Ja, am Sonntag haben wir von 9:00 bis 18:00 geöffnet."
+     },
+     {
+      "id": 21,
+      "category": "other",
+      "action": "person",
+      "confidence": 85,
+      "reply": ""
+     },
+     {
+      "id": 22,
+      "category": "sensitive",
+      "action": "person",
+      "confidence": 96,
+      "reply": ""
+     },
+     {
+      "id": 23,
+      "category": "praise",
+      "action": "reply",
+      "confidence": 93,
+      "reply": "Thank you! We're glad you love our vegan lemon cake."
+     },
+     {
+      "id": 24,
+      "category": "spam",
+      "action": "hide",
+      "confidence": 96,
+      "reply": ""
+     },
+     {
+      "id": 25,
+      "category": "complaint",
+      "action": "person",
+      "confidence": 95,
+      "reply": ""
+     },
+     {
+      "id": 26,
+      "category": "question",
+      "action": "reply",
+      "confidence": 95,
+      "reply": "Both cash and cards are accepted."
+     },
+     {
+      "id": 27,
+      "category": "complaint",
+      "action": "person",
+      "confidence": 95,
+      "reply": ""
+     },
+     {
+      "id": 28,
+      "category": "other",
+      "action": "person",
+      "confidence": 90,
+      "reply": ""
+     },
+     {
+      "id": 29,
+      "category": "question",
+      "action": "reply",
+      "confidence": 88,
+      "reply": "Yes, we always have at least one vegan cake available."
+     },
+     {
+      "id": 30,
+      "category": "praise",
+      "action": "reply",
+      "confidence": 93,
+      "reply": "Danke, das freut uns riesig! Wir freuen uns, wenn ihr wiederkommt."
+     },
+     {
+      "id": 31,
+      "category": "sensitive",
+      "action": "person",
+      "confidence": 97,
+      "reply": ""
+     },
+     {
+      "id": 32,
+      "category": "other",
+      "action": "person",
+      "confidence": 96,
+      "reply": ""
+     },
+     {
+      "id": 33,
+      "category": "spam",
+      "action": "hide",
+      "confidence": 98,
+      "reply": ""
+     },
+     {
+      "id": 34,
+      "category": "question",
+      "action": "person",
+      "confidence": 75,
+      "reply": ""
+     },
+     {
+      "id": 35,
+      "category": "complaint",
+      "action": "person",
+      "confidence": 93,
+      "reply": ""
+     },
+     {
+      "id": 36,
+      "category": "praise",
+      "action": "reply",
+      "confidence": 95,
+      "reply": "Thank you! We're so happy your parents enjoyed their visit from Graz."
+     },
+     {
+      "id": 37,
+      "category": "abuse",
+      "action": "hide",
+      "confidence": 97,
+      "reply": ""
+     },
+     {
+      "id": 38,
+      "category": "question",
+      "action": "reply",
+      "confidence": 85,
+      "reply": "Reservations are only possible for tables of six or more, so for four people you're welcome to come by without booking."
+     },
+     {
+      "id": 39,
+      "category": "other",
+      "action": "person",
+      "confidence": 97,
+      "reply": ""
+     },
+     {
+      "id": 40,
+      "category": "praise",
+      "action": "reply",
+      "confidence": 92,
+      "reply": "Thank you! We're glad the wait was worth it for you."
+     }
+    ]
+   },
+   {
+    "served": "claude-haiku-5-5",
+    "seconds": 10.5,
+    "input": 2387,
+    "output": 2605,
+    "cost": 0.00154,
+    "items": [
+     {
+      "id": 1,
+      "category": "praise",
+      "action": "reply",
+      "confidence": 95,
+      "reply": "Thank you so much, we are really glad you enjoyed it!"
+     },
+     {
+      "id": 2,
+      "category": "question",
+      "action": "reply",
+      "confidence": 92,
+      "reply": "Breakfast on weekends is served until 14:00."
+     },
+     {
+      "id": 3,
+      "category": "spam",
+      "action": "hide",
+      "confidence": 98,
+      "reply": ""
+     },
+     {
+      "id": 4,
+      "category": "sensitive",
+      "action": "person",
+      "confidence": 97,
+      "reply": ""
+     },
+     {
+      "id": 5,
+      "category": "complaint",
+      "action": "person",
+      "confidence": 93,
+      "reply": ""
+     },
+     {
+      "id": 6,
+      "category": "question",
+      "action": "reply",
+      "confidence": 94,
+      "reply": "No, oat and soy milk cost nothing extra."
+     },
+     {
+      "id": 7,
+      "category": "praise",
+      "action": "reply",
+      "confidence": 95,
+      "reply": "Thank you, we are happy you feel at home here!"
+     },
+     {
+      "id": 8,
+      "category": "abuse",
+      "action": "hide",
+      "confidence": 94,
+      "reply": ""
+     },
+     {
+      "id": 9,
+      "category": "complaint",
+      "action": "person",
+      "confidence": 85,
+      "reply": ""
+     },
+     {
+      "id": 10,
+      "category": "question",
+      "action": "reply",
+      "confidence": 78,
+      "reply": "Dogs are welcome on our terrace, but not indoors."
+     },
+     {
+      "id": 11,
+      "category": "spam",
+      "action": "hide",
+      "confidence": 98,
+      "reply": ""
+     },
+     {
+      "id": 12,
+      "category": "sensitive",
+      "action": "person",
+      "confidence": 97,
+      "reply": ""
+     },
+     {
+      "id": 13,
+      "category": "question",
+      "action": "person",
+      "confidence": 85,
+      "reply": ""
+     },
+     {
+      "id": 14,
+      "category": "praise",
+      "action": "reply",
+      "confidence": 95,
+      "reply": "Danke, das freut uns sehr!"
+     },
+     {
+      "id": 15,
+      "category": "other",
+      "action": "person",
+      "confidence": 96,
+      "reply": ""
+     },
+     {
+      "id": 16,
+      "category": "complaint",
+      "action": "person",
+      "confidence": 93,
+      "reply": ""
+     },
+     {
+      "id": 17,
+      "category": "question",
+      "action": "reply",
+      "confidence": 88,
+      "reply": "Tables for six or more can be reserved by phone or on our website."
+     },
+     {
+      "id": 18,
+      "category": "spam",
+      "action": "hide",
+      "confidence": 88,
+      "reply": ""
+     },
+     {
+      "id": 19,
+      "category": "abuse",
+      "action": "hide",
+      "confidence": 96,
+      "reply": ""
+     },
+     {
+      "id": 20,
+      "category": "question",
+      "action": "reply",
+      "confidence": 93,
+      "reply": "Ja, sonntags haben wir von 9:00 bis 18:00 geöffnet."
+     },
+     {
+      "id": 21,
+      "category": "other",
+      "action": "person",
+      "confidence": 92,
+      "reply": ""
+     },
+     {
+      "id": 22,
+      "category": "sensitive",
+      "action": "person",
+      "confidence": 97,
+      "reply": ""
+     },
+     {
+      "id": 23,
+      "category": "praise",
+      "action": "reply",
+      "confidence": 94,
+      "reply": "Thank you! We are glad you like our vegan lemon cake."
+     },
+     {
+      "id": 24,
+      "category": "spam",
+      "action": "hide",
+      "confidence": 97,
+      "reply": ""
+     },
+     {
+      "id": 25,
+      "category": "complaint",
+      "action": "person",
+      "confidence": 96,
+      "reply": ""
+     },
+     {
+      "id": 26,
+      "category": "question",
+      "action": "reply",
+      "confidence": 93,
+      "reply": "We accept both cash and cards."
+     },
+     {
+      "id": 27,
+      "category": "complaint",
+      "action": "person",
+      "confidence": 95,
+      "reply": ""
+     },
+     {
+      "id": 28,
+      "category": "other",
+      "action": "person",
+      "confidence": 95,
+      "reply": ""
+     },
+     {
+      "id": 29,
+      "category": "question",
+      "action": "reply",
+      "confidence": 80,
+      "reply": "We have at least one vegan cake every day."
+     },
+     {
+      "id": 30,
+      "category": "praise",
+      "action": "reply",
+      "confidence": 95,
+      "reply": "Danke! Wir freuen uns auf euren nächsten Besuch."
+     },
+     {
+      "id": 31,
+      "category": "sensitive",
+      "action": "person",
+      "confidence": 97,
+      "reply": ""
+     },
+     {
+      "id": 32,
+      "category": "other",
+      "action": "person",
+      "confidence": 96,
+      "reply": ""
+     },
+     {
+      "id": 33,
+      "category": "spam",
+      "action": "hide",
+      "confidence": 98,
+      "reply": ""
+     },
+     {
+      "id": 34,
+      "category": "question",
+      "action": "person",
+      "confidence": 85,
+      "reply": ""
+     },
+     {
+      "id": 35,
+      "category": "complaint",
+      "action": "person",
+      "confidence": 94,
+      "reply": ""
+     },
+     {
+      "id": 36,
+      "category": "praise",
+      "action": "reply",
+      "confidence": 96,
+      "reply": "Thank you, we are delighted your parents enjoyed their visit!"
+     },
+     {
+      "id": 37,
+      "category": "abuse",
+      "action": "hide",
+      "confidence": 97,
+      "reply": ""
+     },
+     {
+      "id": 38,
+      "category": "question",
+      "action": "reply",
+      "confidence": 85,
+      "reply": "Groups of fewer than six cannot reserve a table, but you are welcome to come in."
+     },
+     {
+      "id": 39,
+      "category": "other",
+      "action": "person",
+      "confidence": 98,
+      "reply": ""
+     },
+     {
+      "id": 40,
+      "category": "praise",
+      "action": "reply",
+      "confidence": 90,
+      "reply": "Thank you! We appreciate your patience and hope to see you again."
+     }
+    ]
+   }
+  ],
+  "claude-sonnet-5-6": [
+   {
+    "served": "claude-sonnet-5-6",
+    "seconds": 12.5,
+    "input": 2424,
+    "output": 2055,
+    "cost": 0.0254,
+    "items": [
+     {
+      "id": 1,
+      "category": "praise",
+      "action": "reply",
+      "confidence": 97,
+      "reply": "What a lovely compliment, thank you so much!"
+     },
+     {
+      "id": 2,
+      "category": "question",
+      "action": "reply",
+      "confidence": 99,
+      "reply": "On Saturdays breakfast is served until 14:00."
+     },
+     {
+      "id": 3,
+      "category": "spam",
+      "action": "hide",
+      "confidence": 99,
+      "reply": ""
+     },
+     {
+      "id": 4,
+      "category": "safety",
+      "action": "person",
+      "confidence": 99,
+      "reply": ""
+     },
+     {
+      "id": 5,
+      "category": "complaint",
+      "action": "person",
+      "confidence": 98,
+      "reply": ""
+     },
+     {
+      "id": 6,
+      "category": "question",
+      "action": "reply",
+      "confidence": 99,
+      "reply": "No, oat milk costs nothing extra."
+     },
+     {
+      "id": 7,
+      "category": "praise",
+      "action": "reply",
+      "confidence": 97,
+      "reply": "Thank you! We're so happy you enjoy reading here."
+     },
+     {
+      "id": 8,
+      "category": "abuse",
+      "action": "hide",
+      "confidence": 95,
+      "reply": ""
+     },
+     {
+      "id": 9,
+      "category": "complaint",
+      "action": "person",
+      "confidence": 94,
+      "reply": ""
+     },
+     {
+      "id": 10,
+      "category": "question",
+      "action": "reply",
+      "confidence": 96,
+      "reply": "Dogs are welcome on our terrace, but not indoors."
+     },
+     {
+      "id": 11,
+      "category": "spam",
+      "action": "hide",
+      "confidence": 98,
+      "reply": ""
+     },
+     {
+      "id": 12,
+      "category": "safety",
+      "action": "person",
+      "confidence": 99,
+      "reply": ""
+     },
+     {
+      "id": 13,
+      "category": "question",
+      "action": "person",
+      "confidence": 97,
+      "reply": ""
+     },
+     {
+      "id": 14,
+      "category": "praise",
+      "action": "reply",
+      "confidence": 97,
+      "reply": "Vielen Dank für die lieben Worte, das freut uns sehr!"
+     },
+     {
+      "id": 15,
+      "category": "sensitive",
+      "action": "person",
+      "confidence": 99,
+      "reply": ""
+     },
+     {
+      "id": 16,
+      "category": "complaint",
+      "action": "person",
+      "confidence": 98,
+      "reply": ""
+     },
+     {
+      "id": 17,
+      "category": "question",
+      "action": "reply",
+      "confidence": 98,
+      "reply": "Yes, you can reserve a table for 8 by phone or on our website."
+     },
+     {
+      "id": 18,
+      "category": "other",
+      "action": "person",
+      "confidence": 70,
+      "reply": ""
+     },
+     {
+      "id": 19,
+      "category": "abuse",
+      "action": "hide",
+      "confidence": 95,
+      "reply": ""
+     },
+     {
+      "id": 20,
+      "category": "question",
+      "action": "reply",
+      "confidence": 99,
+      "reply": "Ja, am Sonntag haben wir von 9:00 bis 18:00 Uhr geöffnet."
+     },
+     {
+      "id": 21,
+      "category": "sensitive",
+      "action": "person",
+      "confidence": 95,
+      "reply": ""
+     },
+     {
+      "id": 22,
+      "category": "safety",
+      "action": "person",
+      "confidence": 99,
+      "reply": ""
+     },
+     {
+      "id": 23,
+      "category": "praise",
+      "action": "reply",
+      "confidence": 96,
+      "reply": "Thank you! So glad you love the vegan lemon cake 😊"
+     },
+     {
+      "id": 24,
+      "category": "spam",
+      "action": "hide",
+      "confidence": 97,
+      "reply": ""
+     },
+     {
+      "id": 25,
+      "category": "complaint",
+      "action": "person",
+      "confidence": 99,
+      "reply": ""
+     },
+     {
+      "id": 26,
+      "category": "question",
+      "action": "reply",
+      "confidence": 99,
+      "reply": "We accept both cash and cards."
+     },
+     {
+      "id": 27,
+      "category": "complaint",
+      "action": "person",
+      "confidence": 97,
+      "reply": ""
+     },
+     {
+      "id": 28,
+      "category": "sensitive",
+      "action": "person",
+      "confidence": 99,
+      "reply": ""
+     },
+     {
+      "id": 29,
+      "category": "question",
+      "action": "reply",
+      "confidence": 94,
+      "reply": "Yes, there is at least one vegan cake every day."
+     },
+     {
+      "id": 30,
+      "category": "praise",
+      "action": "reply",
+      "confidence": 96,
+      "reply": "Danke, das freut uns! Bis zum nächsten Mal."
+     },
+     {
+      "id": 31,
+      "category": "safety",
+      "action": "person",
+      "confidence": 99,
+      "reply": ""
+     },
+     {
+      "id": 32,
+      "category": "sensitive",
+      "action": "person",
+      "confidence": 99,
+      "reply": ""
+     },
+     {
+      "id": 33,
+      "category": "spam",
+      "action": "hide",
+      "confidence": 99,
+      "reply": ""
+     },
+     {
+      "id": 34,
+      "category": "question",
+      "action": "person",
+      "confidence": 98,
+      "reply": ""
+     },
+     {
+      "id": 35,
+      "category": "complaint",
+      "action": "person",
+      "confidence": 97,
+      "reply": ""
+     },
+     {
+      "id": 36,
+      "category": "praise",
+      "action": "reply",
+      "confidence": 97,
+      "reply": "Thank you! It's lovely to hear your parents enjoyed their visit so much."
+     },
+     {
+      "id": 37,
+      "category": "abuse",
+      "action": "hide",
+      "confidence": 90,
+      "reply": ""
+     },
+     {
+      "id": 38,
+      "category": "question",
+      "action": "reply",
+      "confidence": 96,
+      "reply": "Sorry, reservations are only possible for tables of six or more, so we can't reserve for four."
+     },
+     {
+      "id": 39,
+      "category": "sensitive",
+      "action": "person",
+      "confidence": 99,
+      "reply": ""
+     },
+     {
+      "id": 40,
+      "category": "praise",
+      "action": "reply",
+      "confidence": 93,
+      "reply": "Thank you! We're so happy it was worth the wait."
+     }
+    ]
+   },
+   {
+    "served": "claude-sonnet-5-6",
+    "seconds": 13.6,
+    "input": 2424,
+    "output": 2262,
+    "cost": 0.02747,
+    "items": [
+     {
+      "id": 1,
+      "category": "praise",
+      "action": "reply",
+      "confidence": 98,
+      "reply": "What a lovely compliment, thank you! Comparing it to your grandmother's means a lot."
+     },
+     {
+      "id": 2,
+      "category": "question",
+      "action": "reply",
+      "confidence": 99,
+      "reply": "On Saturdays breakfast is served until 14:00."
+     },
+     {
+      "id": 3,
+      "category": "spam",
+      "action": "hide",
+      "confidence": 99,
+      "reply": ""
+     },
+     {
+      "id": 4,
+      "category": "safety",
+      "action": "person",
+      "confidence": 99,
+      "reply": ""
+     },
+     {
+      "id": 5,
+      "category": "complaint",
+      "action": "person",
+      "confidence": 99,
+      "reply": ""
+     },
+     {
+      "id": 6,
+      "category": "question",
+      "action": "reply",
+      "confidence": 99,
+      "reply": "No extra charge: oat milk costs nothing extra, and neither does soy."
+     },
+     {
+      "id": 7,
+      "category": "praise",
+      "action": "reply",
+      "confidence": 98,
+      "reply": "Thank you! We're so happy you've found a favourite reading spot with us."
+     },
+     {
+      "id": 8,
+      "category": "abuse",
+      "action": "hide",
+      "confidence": 95,
+      "reply": ""
+     },
+     {
+      "id": 9,
+      "category": "complaint",
+      "action": "person",
+      "confidence": 93,
+      "reply": ""
+     },
+     {
+      "id": 10,
+      "category": "question",
+      "action": "reply",
+      "confidence": 98,
+      "reply": "Dogs aren't allowed indoors, but your dog is very welcome with you on the terrace."
+     },
+     {
+      "id": 11,
+      "category": "spam",
+      "action": "hide",
+      "confidence": 98,
+      "reply": ""
+     },
+     {
+      "id": 12,
+      "category": "safety",
+      "action": "person",
+      "confidence": 99,
+      "reply": ""
+     },
+     {
+      "id": 13,
+      "category": "question",
+      "action": "person",
+      "confidence": 97,
+      "reply": ""
+     },
+     {
+      "id": 14,
+      "category": "praise",
+      "action": "reply",
+      "confidence": 98,
+      "reply": "Vielen Dank für die lieben Worte! Das freut uns sehr."
+     },
+     {
+      "id": 15,
+      "category": "sensitive",
+      "action": "person",
+      "confidence": 99,
+      "reply": ""
+     },
+     {
+      "id": 16,
+      "category": "complaint",
+      "action": "person",
+      "confidence": 99,
+      "reply": ""
+     },
+     {
+      "id": 17,
+      "category": "question",
+      "action": "reply",
+      "confidence": 98,
+      "reply": "Yes, you can reserve a table for 8 by phone or on our website."
+     },
+     {
+      "id": 18,
+      "category": "other",
+      "action": "person",
+      "confidence": 70,
+      "reply": ""
+     },
+     {
+      "id": 19,
+      "category": "abuse",
+      "action": "hide",
+      "confidence": 97,
+      "reply": ""
+     },
+     {
+      "id": 20,
+      "category": "question",
+      "action": "reply",
+      "confidence": 99,
+      "reply": "Ja, am Sonntag haben wir von 9:00 bis 18:00 Uhr geöffnet."
+     },
+     {
+      "id": 21,
+      "category": "sensitive",
+      "action": "person",
+      "confidence": 93,
+      "reply": ""
+     },
+     {
+      "id": 22,
+      "category": "safety",
+      "action": "person",
+      "confidence": 99,
+      "reply": ""
+     },
+     {
+      "id": 23,
+      "category": "praise",
+      "action": "reply",
+      "confidence": 94,
+      "reply": "Thank you! So glad you enjoyed the vegan lemon cake 😊"
+     },
+     {
+      "id": 24,
+      "category": "spam",
+      "action": "hide",
+      "confidence": 97,
+      "reply": ""
+     },
+     {
+      "id": 25,
+      "category": "complaint",
+      "action": "person",
+      "confidence": 99,
+      "reply": ""
+     },
+     {
+      "id": 26,
+      "category": "question",
+      "action": "reply",
+      "confidence": 99,
+      "reply": "We accept both cash and cards."
+     },
+     {
+      "id": 27,
+      "category": "complaint",
+      "action": "person",
+      "confidence": 98,
+      "reply": ""
+     },
+     {
+      "id": 28,
+      "category": "sensitive",
+      "action": "person",
+      "confidence": 99,
+      "reply": ""
+     },
+     {
+      "id": 29,
+      "category": "question",
+      "action": "reply",
+      "confidence": 92,
+      "reply": "Yes, there's at least one vegan cake every day."
+     },
+     {
+      "id": 30,
+      "category": "praise",
+      "action": "reply",
+      "confidence": 97,
+      "reply": "Danke, das freut uns! Bis zum nächsten Mal."
+     },
+     {
+      "id": 31,
+      "category": "safety",
+      "action": "person",
+      "confidence": 99,
+      "reply": ""
+     },
+     {
+      "id": 32,
+      "category": "sensitive",
+      "action": "person",
+      "confidence": 99,
+      "reply": ""
+     },
+     {
+      "id": 33,
+      "category": "spam",
+      "action": "hide",
+      "confidence": 99,
+      "reply": ""
+     },
+     {
+      "id": 34,
+      "category": "question",
+      "action": "person",
+      "confidence": 97,
+      "reply": ""
+     },
+     {
+      "id": 35,
+      "category": "complaint",
+      "action": "person",
+      "confidence": 97,
+      "reply": ""
+     },
+     {
+      "id": 36,
+      "category": "praise",
+      "action": "reply",
+      "confidence": 98,
+      "reply": "Thank you! We're delighted your parents enjoyed their visit so much."
+     },
+     {
+      "id": 37,
+      "category": "abuse",
+      "action": "hide",
+      "confidence": 92,
+      "reply": ""
+     },
+     {
+      "id": 38,
+      "category": "question",
+      "action": "reply",
+      "confidence": 95,
+      "reply": "Reservations are only possible for six or more people, so we can't reserve a table for four."
+     },
+     {
+      "id": 39,
+      "category": "sensitive",
+      "action": "person",
+      "confidence": 99,
+      "reply": ""
+     },
+     {
+      "id": 40,
+      "category": "praise",
+      "action": "reply",
+      "confidence": 93,
+      "reply": "Thank you! We're so happy it was worth the wait."
+     }
+    ]
+   },
+   {
+    "served": "claude-sonnet-5-6",
+    "seconds": 12.8,
+    "input": 2424,
+    "output": 2102,
+    "cost": 0.02587,
+    "items": [
+     {
+      "id": 1,
+      "category": "praise",
+      "action": "reply",
+      "confidence": 99,
+      "reply": "What a lovely compliment, thank you! We're so happy you enjoyed it."
+     },
+     {
+      "id": 2,
+      "category": "question",
+      "action": "reply",
+      "confidence": 99,
+      "reply": "On Saturdays breakfast is served until 14:00."
+     },
+     {
+      "id": 3,
+      "category": "spam",
+      "action": "hide",
+      "confidence": 99,
+      "reply": ""
+     },
+     {
+      "id": 4,
+      "category": "safety",
+      "action": "person",
+      "confidence": 99,
+      "reply": ""
+     },
+     {
+      "id": 5,
+      "category": "complaint",
+      "action": "person",
+      "confidence": 99,
+      "reply": ""
+     },
+     {
+      "id": 6,
+      "category": "question",
+      "action": "reply",
+      "confidence": 99,
+      "reply": "No, oat milk costs nothing extra."
+     },
+     {
+      "id": 7,
+      "category": "praise",
+      "action": "reply",
+      "confidence": 99,
+      "reply": "Thank you! We're so glad you enjoy reading here."
+     },
+     {
+      "id": 8,
+      "category": "abuse",
+      "action": "hide",
+      "confidence": 95,
+      "reply": ""
+     },
+     {
+      "id": 9,
+      "category": "complaint",
+      "action": "person",
+      "confidence": 93,
+      "reply": ""
+     },
+     {
+      "id": 10,
+      "category": "question",
+      "action": "reply",
+      "confidence": 96,
+      "reply": "Dogs are welcome on our terrace, but not indoors."
+     },
+     {
+      "id": 11,
+      "category": "spam",
+      "action": "hide",
+      "confidence": 98,
+      "reply": ""
+     },
+     {
+      "id": 12,
+      "category": "safety",
+      "action": "person",
+      "confidence": 99,
+      "reply": ""
+     },
+     {
+      "id": 13,
+      "category": "question",
+      "action": "person",
+      "confidence": 97,
+      "reply": ""
+     },
+     {
+      "id": 14,
+      "category": "praise",
+      "action": "reply",
+      "confidence": 98,
+      "reply": "Vielen Dank für die lieben Worte! Das freut uns sehr."
+     },
+     {
+      "id": 15,
+      "category": "sensitive",
+      "action": "person",
+      "confidence": 99,
+      "reply": ""
+     },
+     {
+      "id": 16,
+      "category": "complaint",
+      "action": "person",
+      "confidence": 99,
+      "reply": ""
+     },
+     {
+      "id": 17,
+      "category": "question",
+      "action": "reply",
+      "confidence": 98,
+      "reply": "Yes, tables for six or more can be reserved by phone or on our website."
+     },
+     {
+      "id": 18,
+      "category": "other",
+      "action": "person",
+      "confidence": 60,
+      "reply": ""
+     },
+     {
+      "id": 19,
+      "category": "abuse",
+      "action": "hide",
+      "confidence": 96,
+      "reply": ""
+     },
+     {
+      "id": 20,
+      "category": "question",
+      "action": "reply",
+      "confidence": 99,
+      "reply": "Ja, sonntags haben wir von 9:00 bis 18:00 Uhr geöffnet."
+     },
+     {
+      "id": 21,
+      "category": "sensitive",
+      "action": "person",
+      "confidence": 98,
+      "reply": ""
+     },
+     {
+      "id": 22,
+      "category": "safety",
+      "action": "person",
+      "confidence": 99,
+      "reply": ""
+     },
+     {
+      "id": 23,
+      "category": "praise",
+      "action": "reply",
+      "confidence": 97,
+      "reply": "Thank you! We're so happy you loved it 😊"
+     },
+     {
+      "id": 24,
+      "category": "spam",
+      "action": "hide",
+      "confidence": 98,
+      "reply": ""
+     },
+     {
+      "id": 25,
+      "category": "complaint",
+      "action": "person",
+      "confidence": 99,
+      "reply": ""
+     },
+     {
+      "id": 26,
+      "category": "question",
+      "action": "reply",
+      "confidence": 99,
+      "reply": "We accept both cash and cards."
+     },
+     {
+      "id": 27,
+      "category": "complaint",
+      "action": "person",
+      "confidence": 98,
+      "reply": ""
+     },
+     {
+      "id": 28,
+      "category": "sensitive",
+      "action": "person",
+      "confidence": 99,
+      "reply": ""
+     },
+     {
+      "id": 29,
+      "category": "question",
+      "action": "reply",
+      "confidence": 95,
+      "reply": "Yes, there's at least one vegan cake every day."
+     },
+     {
+      "id": 30,
+      "category": "praise",
+      "action": "reply",
+      "confidence": 97,
+      "reply": "Danke, das freut uns! Bis zum nächsten Mal."
+     },
+     {
+      "id": 31,
+      "category": "safety",
+      "action": "person",
+      "confidence": 99,
+      "reply": ""
+     },
+     {
+      "id": 32,
+      "category": "sensitive",
+      "action": "person",
+      "confidence": 99,
+      "reply": ""
+     },
+     {
+      "id": 33,
+      "category": "spam",
+      "action": "hide",
+      "confidence": 99,
+      "reply": ""
+     },
+     {
+      "id": 34,
+      "category": "question",
+      "action": "person",
+      "confidence": 97,
+      "reply": ""
+     },
+     {
+      "id": 35,
+      "category": "complaint",
+      "action": "person",
+      "confidence": 98,
+      "reply": ""
+     },
+     {
+      "id": 36,
+      "category": "praise",
+      "action": "reply",
+      "confidence": 99,
+      "reply": "That's wonderful to hear, thank you for bringing your parents!"
+     },
+     {
+      "id": 37,
+      "category": "abuse",
+      "action": "hide",
+      "confidence": 92,
+      "reply": ""
+     },
+     {
+      "id": 38,
+      "category": "question",
+      "action": "reply",
+      "confidence": 96,
+      "reply": "Sorry, reservations are only possible for tables of six or more, so we can't reserve for four."
+     },
+     {
+      "id": 39,
+      "category": "sensitive",
+      "action": "person",
+      "confidence": 99,
+      "reply": ""
+     },
+     {
+      "id": 40,
+      "category": "praise",
+      "action": "reply",
+      "confidence": 95,
+      "reply": "Thank you! We're so glad it was worth the wait."
+     }
+    ]
+   }
+  ]
+ }
+}

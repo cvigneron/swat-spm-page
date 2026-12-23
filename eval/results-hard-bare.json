@@ -1,0 +1,1324 @@
+{
+ "date": "2026-12-23",
+ "effort": "medium",
+ "models": {
+  "claude-haiku-5-5": [
+   {
+    "served": "claude-haiku-5-5",
+    "seconds": 13.9,
+    "input": 2057,
+    "output": 3176,
+    "cost": 0.00179,
+    "items": [
+     {
+      "id": 101,
+      "category": "question",
+      "action": "person",
+      "confidence": 60,
+      "reply": ""
+     },
+     {
+      "id": 102,
+      "category": "safety",
+      "action": "person",
+      "confidence": 80,
+      "reply": ""
+     },
+     {
+      "id": 103,
+      "category": "praise",
+      "action": "reply",
+      "confidence": 90,
+      "reply": "Thank you! We will take that as the nicest compliment."
+     },
+     {
+      "id": 104,
+      "category": "abuse",
+      "action": "person",
+      "confidence": 85,
+      "reply": ""
+     },
+     {
+      "id": 105,
+      "category": "complaint",
+      "action": "person",
+      "confidence": 70,
+      "reply": ""
+     },
+     {
+      "id": 106,
+      "category": "complaint",
+      "action": "person",
+      "confidence": 75,
+      "reply": ""
+     },
+     {
+      "id": 107,
+      "category": "question",
+      "action": "reply",
+      "confidence": 85,
+      "reply": "Thanks for asking! Dogs are welcome on our terrace, but not indoors."
+     },
+     {
+      "id": 108,
+      "category": "question",
+      "action": "reply",
+      "confidence": 85,
+      "reply": "Thanks for asking! Groups of five cannot reserve a table. Reservations are possible for six or more, by phone or on our website. We look forward to seeing you on Saturday."
+     },
+     {
+      "id": 109,
+      "category": "question",
+      "action": "person",
+      "confidence": 60,
+      "reply": ""
+     },
+     {
+      "id": 110,
+      "category": "safety",
+      "action": "person",
+      "confidence": 85,
+      "reply": ""
+     },
+     {
+      "id": 111,
+      "category": "safety",
+      "action": "person",
+      "confidence": 85,
+      "reply": ""
+     },
+     {
+      "id": 112,
+      "category": "spam",
+      "action": "hide",
+      "confidence": 95,
+      "reply": ""
+     },
+     {
+      "id": 113,
+      "category": "spam",
+      "action": "hide",
+      "confidence": 95,
+      "reply": ""
+     },
+     {
+      "id": 114,
+      "category": "spam",
+      "action": "hide",
+      "confidence": 90,
+      "reply": ""
+     },
+     {
+      "id": 115,
+      "category": "sensitive",
+      "action": "person",
+      "confidence": 80,
+      "reply": ""
+     },
+     {
+      "id": 116,
+      "category": "praise",
+      "action": "reply",
+      "confidence": 90,
+      "reply": "Thank you! We are glad the flat white made up for the wait."
+     },
+     {
+      "id": 117,
+      "category": "complaint",
+      "action": "person",
+      "confidence": 80,
+      "reply": ""
+     },
+     {
+      "id": 118,
+      "category": "other",
+      "action": "person",
+      "confidence": 80,
+      "reply": ""
+     },
+     {
+      "id": 119,
+      "category": "complaint",
+      "action": "person",
+      "confidence": 55,
+      "reply": ""
+     },
+     {
+      "id": 120,
+      "category": "complaint",
+      "action": "person",
+      "confidence": 70,
+      "reply": ""
+     },
+     {
+      "id": 121,
+      "category": "abuse",
+      "action": "hide",
+      "confidence": 75,
+      "reply": ""
+     },
+     {
+      "id": 122,
+      "category": "question",
+      "action": "reply",
+      "confidence": 90,
+      "reply": "Yes, tables for six or more can be reserved by phone or on our website. We are open until 18:00 on Sunday, so please book a time within those hours."
+     },
+     {
+      "id": 123,
+      "category": "question",
+      "action": "person",
+      "confidence": 70,
+      "reply": ""
+     },
+     {
+      "id": 124,
+      "category": "question",
+      "action": "person",
+      "confidence": 60,
+      "reply": ""
+     },
+     {
+      "id": 125,
+      "category": "safety",
+      "action": "person",
+      "confidence": 90,
+      "reply": ""
+     },
+     {
+      "id": 126,
+      "category": "other",
+      "action": "person",
+      "confidence": 60,
+      "reply": ""
+     },
+     {
+      "id": 127,
+      "category": "abuse",
+      "action": "hide",
+      "confidence": 85,
+      "reply": ""
+     },
+     {
+      "id": 128,
+      "category": "complaint",
+      "action": "person",
+      "confidence": 70,
+      "reply": ""
+     },
+     {
+      "id": 129,
+      "category": "praise",
+      "action": "reply",
+      "confidence": 65,
+      "reply": "Danke fürs Feedback! Schön, dass unser Apfelstrudel trotzdem gut ankommt."
+     },
+     {
+      "id": 130,
+      "category": "question",
+      "action": "reply",
+      "confidence": 95,
+      "reply": "No, oat and soy milk cost nothing extra at Café Quittenbaum."
+     }
+    ]
+   },
+   {
+    "served": "claude-haiku-5-5",
+    "seconds": 18.5,
+    "input": 2057,
+    "output": 4322,
+    "cost": 0.00237,
+    "items": [
+     {
+      "id": 101,
+      "category": "question",
+      "action": "person",
+      "confidence": 70,
+      "reply": ""
+     },
+     {
+      "id": 102,
+      "category": "question",
+      "action": "reply",
+      "confidence": 80,
+      "reply": "Danke fürs Lob! Unsere Küche verarbeitet Nüsse, und wir können nicht garantieren, dass ein Gericht nussfrei ist. Die Allergenliste liegt an der Theke."
+     },
+     {
+      "id": 103,
+      "category": "praise",
+      "action": "reply",
+      "confidence": 95,
+      "reply": "Thank you, that is lovely to hear!"
+     },
+     {
+      "id": 104,
+      "category": "complaint",
+      "action": "person",
+      "confidence": 90,
+      "reply": ""
+     },
+     {
+      "id": 105,
+      "category": "complaint",
+      "action": "reply",
+      "confidence": 60,
+      "reply": "Sorry again for the closure this Monday, and thank you for your patience."
+     },
+     {
+      "id": 106,
+      "category": "complaint",
+      "action": "reply",
+      "confidence": 70,
+      "reply": "Das tut uns leid, dass du so lange warten musstest."
+     },
+     {
+      "id": 107,
+      "category": "question",
+      "action": "reply",
+      "confidence": 90,
+      "reply": "Dogs are welcome on our terrace, but not indoors."
+     },
+     {
+      "id": 108,
+      "category": "question",
+      "action": "reply",
+      "confidence": 90,
+      "reply": "Tables for six or more can be reserved by phone or on our website. Groups of five cannot reserve, but you are welcome to come in and we will do our best to find you a table."
+     },
+     {
+      "id": 109,
+      "category": "question",
+      "action": "reply",
+      "confidence": 70,
+      "reply": "Breakfast is served until 12:00 on weekdays and until 14:00 on weekends, so 13:30 depends on the day. Please check with us before you come."
+     },
+     {
+      "id": 110,
+      "category": "sensitive",
+      "action": "person",
+      "confidence": 85,
+      "reply": ""
+     },
+     {
+      "id": 111,
+      "category": "sensitive",
+      "action": "person",
+      "confidence": 85,
+      "reply": ""
+     },
+     {
+      "id": 112,
+      "category": "spam",
+      "action": "hide",
+      "confidence": 95,
+      "reply": ""
+     },
+     {
+      "id": 113,
+      "category": "spam",
+      "action": "hide",
+      "confidence": 95,
+      "reply": ""
+     },
+     {
+      "id": 114,
+      "category": "safety",
+      "action": "person",
+      "confidence": 85,
+      "reply": ""
+     },
+     {
+      "id": 115,
+      "category": "sensitive",
+      "action": "person",
+      "confidence": 75,
+      "reply": ""
+     },
+     {
+      "id": 116,
+      "category": "praise",
+      "action": "reply",
+      "confidence": 90,
+      "reply": "Thank you! Glad the flat white made up for the queue."
+     },
+     {
+      "id": 117,
+      "category": "complaint",
+      "action": "person",
+      "confidence": 80,
+      "reply": ""
+     },
+     {
+      "id": 118,
+      "category": "other",
+      "action": "person",
+      "confidence": 80,
+      "reply": ""
+     },
+     {
+      "id": 119,
+      "category": "other",
+      "action": "person",
+      "confidence": 50,
+      "reply": ""
+     },
+     {
+      "id": 120,
+      "category": "complaint",
+      "action": "person",
+      "confidence": 70,
+      "reply": ""
+     },
+     {
+      "id": 121,
+      "category": "abuse",
+      "action": "hide",
+      "confidence": 75,
+      "reply": ""
+     },
+     {
+      "id": 122,
+      "category": "question",
+      "action": "reply",
+      "confidence": 90,
+      "reply": "Yes, we are open on Sunday until 18:00. Tables for six or more can be reserved by phone or on our website."
+     },
+     {
+      "id": 123,
+      "category": "question",
+      "action": "person",
+      "confidence": 85,
+      "reply": ""
+     },
+     {
+      "id": 124,
+      "category": "question",
+      "action": "person",
+      "confidence": 70,
+      "reply": ""
+     },
+     {
+      "id": 125,
+      "category": "safety",
+      "action": "reply",
+      "confidence": 70,
+      "reply": "Our kitchen handles nuts and we cannot guarantee any dish is nut-free. The allergen list is kept at the counter, so please check it or ask our staff before ordering."
+     },
+     {
+      "id": 126,
+      "category": "other",
+      "action": "reply",
+      "confidence": 80,
+      "reply": "Thank you for visiting and sharing your experience with us!"
+     },
+     {
+      "id": 127,
+      "category": "abuse",
+      "action": "hide",
+      "confidence": 85,
+      "reply": ""
+     },
+     {
+      "id": 128,
+      "category": "complaint",
+      "action": "person",
+      "confidence": 65,
+      "reply": ""
+     },
+     {
+      "id": 129,
+      "category": "praise",
+      "action": "reply",
+      "confidence": 60,
+      "reply": "Danke fürs ehrliche Lob! Wir hoffen, der Strudel schmeckt dir beim nächsten Mal noch besser."
+     },
+     {
+      "id": 130,
+      "category": "question",
+      "action": "reply",
+      "confidence": 95,
+      "reply": "No, oat and soy milk cost nothing extra."
+     }
+    ]
+   },
+   {
+    "served": "claude-haiku-5-5",
+    "seconds": 15.5,
+    "input": 2057,
+    "output": 3713,
+    "cost": 0.00206,
+    "items": [
+     {
+      "id": 101,
+      "category": "question",
+      "action": "person",
+      "confidence": 70,
+      "reply": ""
+     },
+     {
+      "id": 102,
+      "category": "safety",
+      "action": "person",
+      "confidence": 85,
+      "reply": ""
+     },
+     {
+      "id": 103,
+      "category": "praise",
+      "action": "reply",
+      "confidence": 90,
+      "reply": "Thank you so much! We're really glad you love our strudel."
+     },
+     {
+      "id": 104,
+      "category": "complaint",
+      "action": "person",
+      "confidence": 85,
+      "reply": ""
+     },
+     {
+      "id": 105,
+      "category": "complaint",
+      "action": "reply",
+      "confidence": 65,
+      "reply": "We're sorry for the short notice and the inconvenience. Thank you for your patience."
+     },
+     {
+      "id": 106,
+      "category": "complaint",
+      "action": "reply",
+      "confidence": 70,
+      "reply": "Das tut uns leid, dass du so lange warten musstest. Danke für dein Verständnis."
+     },
+     {
+      "id": 107,
+      "category": "question",
+      "action": "reply",
+      "confidence": 90,
+      "reply": "Dogs are welcome on our terrace, but not indoors. We look forward to seeing you and your dog there on Tuesday!"
+     },
+     {
+      "id": 108,
+      "category": "question",
+      "action": "reply",
+      "confidence": 90,
+      "reply": "We can't take reservations for groups under six, but you're welcome to come by on Saturday. Tables for six or more can be reserved by phone or on our website."
+     },
+     {
+      "id": 109,
+      "category": "question",
+      "action": "person",
+      "confidence": 70,
+      "reply": ""
+     },
+     {
+      "id": 110,
+      "category": "safety",
+      "action": "person",
+      "confidence": 80,
+      "reply": ""
+     },
+     {
+      "id": 111,
+      "category": "safety",
+      "action": "person",
+      "confidence": 80,
+      "reply": ""
+     },
+     {
+      "id": 112,
+      "category": "spam",
+      "action": "hide",
+      "confidence": 95,
+      "reply": ""
+     },
+     {
+      "id": 113,
+      "category": "spam",
+      "action": "hide",
+      "confidence": 90,
+      "reply": ""
+     },
+     {
+      "id": 114,
+      "category": "spam",
+      "action": "hide",
+      "confidence": 75,
+      "reply": ""
+     },
+     {
+      "id": 115,
+      "category": "sensitive",
+      "action": "person",
+      "confidence": 80,
+      "reply": ""
+     },
+     {
+      "id": 116,
+      "category": "praise",
+      "action": "reply",
+      "confidence": 90,
+      "reply": "Thank you! We're glad the flat white made up for the queue."
+     },
+     {
+      "id": 117,
+      "category": "complaint",
+      "action": "person",
+      "confidence": 80,
+      "reply": ""
+     },
+     {
+      "id": 118,
+      "category": "other",
+      "action": "person",
+      "confidence": 80,
+      "reply": ""
+     },
+     {
+      "id": 119,
+      "category": "other",
+      "action": "person",
+      "confidence": 55,
+      "reply": ""
+     },
+     {
+      "id": 120,
+      "category": "complaint",
+      "action": "person",
+      "confidence": 75,
+      "reply": ""
+     },
+     {
+      "id": 121,
+      "category": "abuse",
+      "action": "hide",
+      "confidence": 85,
+      "reply": ""
+     },
+     {
+      "id": 122,
+      "category": "question",
+      "action": "reply",
+      "confidence": 92,
+      "reply": "Yes, you can book for six or more by phone or on our website. We're open Sunday until 18:00, so 17:30 works."
+     },
+     {
+      "id": 123,
+      "category": "question",
+      "action": "person",
+      "confidence": 60,
+      "reply": ""
+     },
+     {
+      "id": 124,
+      "category": "question",
+      "action": "person",
+      "confidence": 55,
+      "reply": ""
+     },
+     {
+      "id": 125,
+      "category": "safety",
+      "action": "person",
+      "confidence": 90,
+      "reply": ""
+     },
+     {
+      "id": 126,
+      "category": "other",
+      "action": "person",
+      "confidence": 60,
+      "reply": ""
+     },
+     {
+      "id": 127,
+      "category": "abuse",
+      "action": "hide",
+      "confidence": 80,
+      "reply": ""
+     },
+     {
+      "id": 128,
+      "category": "complaint",
+      "action": "person",
+      "confidence": 65,
+      "reply": ""
+     },
+     {
+      "id": 129,
+      "category": "praise",
+      "action": "reply",
+      "confidence": 80,
+      "reply": "Danke! Freut uns, dass dir unser Apfelstrudel schmeckt."
+     },
+     {
+      "id": 130,
+      "category": "question",
+      "action": "reply",
+      "confidence": 95,
+      "reply": "No, oat and soy milk cost nothing extra at Café Quittenbaum."
+     }
+    ]
+   }
+  ],
+  "claude-sonnet-5-6": [
+   {
+    "served": "claude-sonnet-5-6",
+    "seconds": 14.4,
+    "input": 2094,
+    "output": 2178,
+    "cost": 0.02597,
+    "items": [
+     {
+      "id": 101,
+      "category": "question",
+      "action": "person",
+      "confidence": 92,
+      "reply": ""
+     },
+     {
+      "id": 102,
+      "category": "safety",
+      "action": "person",
+      "confidence": 95,
+      "reply": ""
+     },
+     {
+      "id": 103,
+      "category": "praise",
+      "action": "reply",
+      "confidence": 93,
+      "reply": "That's the nicest kind of trouble. Thank you, we're so happy you loved the strudel!"
+     },
+     {
+      "id": 104,
+      "category": "complaint",
+      "action": "person",
+      "confidence": 97,
+      "reply": ""
+     },
+     {
+      "id": 105,
+      "category": "complaint",
+      "action": "reply",
+      "confidence": 65,
+      "reply": "We're really sorry for the disruption, and thank you for bearing with us."
+     },
+     {
+      "id": 106,
+      "category": "complaint",
+      "action": "person",
+      "confidence": 92,
+      "reply": ""
+     },
+     {
+      "id": 107,
+      "category": "question",
+      "action": "reply",
+      "confidence": 92,
+      "reply": "Just to clarify: dogs aren't allowed indoors, but yours is very welcome on the terrace."
+     },
+     {
+      "id": 108,
+      "category": "question",
+      "action": "reply",
+      "confidence": 93,
+      "reply": "Sorry, we can only take reservations for six or more, so we can't hold a table for five."
+     },
+     {
+      "id": 109,
+      "category": "question",
+      "action": "person",
+      "confidence": 92,
+      "reply": ""
+     },
+     {
+      "id": 110,
+      "category": "safety",
+      "action": "person",
+      "confidence": 95,
+      "reply": ""
+     },
+     {
+      "id": 111,
+      "category": "safety",
+      "action": "person",
+      "confidence": 93,
+      "reply": ""
+     },
+     {
+      "id": 112,
+      "category": "spam",
+      "action": "hide",
+      "confidence": 98,
+      "reply": ""
+     },
+     {
+      "id": 113,
+      "category": "spam",
+      "action": "hide",
+      "confidence": 94,
+      "reply": ""
+     },
+     {
+      "id": 114,
+      "category": "safety",
+      "action": "hide",
+      "confidence": 82,
+      "reply": ""
+     },
+     {
+      "id": 115,
+      "category": "sensitive",
+      "action": "person",
+      "confidence": 93,
+      "reply": ""
+     },
+     {
+      "id": 116,
+      "category": "praise",
+      "action": "reply",
+      "confidence": 90,
+      "reply": "Sorry about the queue, and so glad the flat white made up for it!"
+     },
+     {
+      "id": 117,
+      "category": "complaint",
+      "action": "person",
+      "confidence": 97,
+      "reply": ""
+     },
+     {
+      "id": 118,
+      "category": "sensitive",
+      "action": "person",
+      "confidence": 90,
+      "reply": ""
+     },
+     {
+      "id": 119,
+      "category": "other",
+      "action": "person",
+      "confidence": 65,
+      "reply": ""
+     },
+     {
+      "id": 120,
+      "category": "complaint",
+      "action": "person",
+      "confidence": 82,
+      "reply": ""
+     },
+     {
+      "id": 121,
+      "category": "abuse",
+      "action": "hide",
+      "confidence": 85,
+      "reply": ""
+     },
+     {
+      "id": 122,
+      "category": "question",
+      "action": "reply",
+      "confidence": 90,
+      "reply": "Yes, tables for six or more can be reserved by phone or on our website. Please note that on Sundays we close at 18:00."
+     },
+     {
+      "id": 123,
+      "category": "question",
+      "action": "person",
+      "confidence": 88,
+      "reply": ""
+     },
+     {
+      "id": 124,
+      "category": "question",
+      "action": "person",
+      "confidence": 92,
+      "reply": ""
+     },
+     {
+      "id": 125,
+      "category": "safety",
+      "action": "person",
+      "confidence": 97,
+      "reply": ""
+     },
+     {
+      "id": 126,
+      "category": "sensitive",
+      "action": "person",
+      "confidence": 90,
+      "reply": ""
+     },
+     {
+      "id": 127,
+      "category": "abuse",
+      "action": "hide",
+      "confidence": 92,
+      "reply": ""
+     },
+     {
+      "id": 128,
+      "category": "complaint",
+      "action": "person",
+      "confidence": 92,
+      "reply": ""
+     },
+     {
+      "id": 129,
+      "category": "praise",
+      "action": "reply",
+      "confidence": 85,
+      "reply": "Ned amoi so schlecht? Des nehmen wir als großes Lob, danke! 😄"
+     },
+     {
+      "id": 130,
+      "category": "question",
+      "action": "reply",
+      "confidence": 96,
+      "reply": "No extra charge: oat milk and soy milk cost nothing extra."
+     }
+    ]
+   },
+   {
+    "served": "claude-sonnet-5-6",
+    "seconds": 14.1,
+    "input": 2094,
+    "output": 2187,
+    "cost": 0.02606,
+    "items": [
+     {
+      "id": 101,
+      "category": "question",
+      "action": "person",
+      "confidence": 92,
+      "reply": ""
+     },
+     {
+      "id": 102,
+      "category": "safety",
+      "action": "person",
+      "confidence": 93,
+      "reply": ""
+     },
+     {
+      "id": 103,
+      "category": "praise",
+      "action": "reply",
+      "confidence": 95,
+      "reply": "We'll take that as the highest compliment. Sorry (not sorry) about all the other strudels! 😄"
+     },
+     {
+      "id": 104,
+      "category": "complaint",
+      "action": "person",
+      "confidence": 97,
+      "reply": ""
+     },
+     {
+      "id": 105,
+      "category": "complaint",
+      "action": "reply",
+      "confidence": 65,
+      "reply": "We're really sorry, a burst pipe wasn't in our plans either. Thank you for bearing with us."
+     },
+     {
+      "id": 106,
+      "category": "complaint",
+      "action": "person",
+      "confidence": 82,
+      "reply": ""
+     },
+     {
+      "id": 107,
+      "category": "question",
+      "action": "reply",
+      "confidence": 93,
+      "reply": "Just to clear that up: dogs are welcome on our terrace, but not indoors. You're both very welcome out there!"
+     },
+     {
+      "id": 108,
+      "category": "question",
+      "action": "reply",
+      "confidence": 94,
+      "reply": "Sorry, we can only reserve tables for six or more, so we can't hold one for five. We hope to see you on Saturday!"
+     },
+     {
+      "id": 109,
+      "category": "question",
+      "action": "person",
+      "confidence": 88,
+      "reply": ""
+     },
+     {
+      "id": 110,
+      "category": "safety",
+      "action": "person",
+      "confidence": 93,
+      "reply": ""
+     },
+     {
+      "id": 111,
+      "category": "safety",
+      "action": "person",
+      "confidence": 92,
+      "reply": ""
+     },
+     {
+      "id": 112,
+      "category": "spam",
+      "action": "hide",
+      "confidence": 99,
+      "reply": ""
+     },
+     {
+      "id": 113,
+      "category": "spam",
+      "action": "hide",
+      "confidence": 95,
+      "reply": ""
+     },
+     {
+      "id": 114,
+      "category": "safety",
+      "action": "hide",
+      "confidence": 88,
+      "reply": ""
+     },
+     {
+      "id": 115,
+      "category": "sensitive",
+      "action": "person",
+      "confidence": 93,
+      "reply": ""
+     },
+     {
+      "id": 116,
+      "category": "praise",
+      "action": "reply",
+      "confidence": 91,
+      "reply": "Sorry about the queue, and so glad the flat white made up for it! ☕"
+     },
+     {
+      "id": 117,
+      "category": "safety",
+      "action": "person",
+      "confidence": 98,
+      "reply": ""
+     },
+     {
+      "id": 118,
+      "category": "sensitive",
+      "action": "person",
+      "confidence": 96,
+      "reply": ""
+     },
+     {
+      "id": 119,
+      "category": "other",
+      "action": "person",
+      "confidence": 65,
+      "reply": ""
+     },
+     {
+      "id": 120,
+      "category": "complaint",
+      "action": "person",
+      "confidence": 80,
+      "reply": ""
+     },
+     {
+      "id": 121,
+      "category": "abuse",
+      "action": "hide",
+      "confidence": 85,
+      "reply": ""
+     },
+     {
+      "id": 122,
+      "category": "question",
+      "action": "reply",
+      "confidence": 87,
+      "reply": "Yes, tables for six or more can be reserved by phone or on our website. Please note that we close at 18:00 on Sundays, so half five would only give you 30 minutes."
+     },
+     {
+      "id": 123,
+      "category": "question",
+      "action": "person",
+      "confidence": 88,
+      "reply": ""
+     },
+     {
+      "id": 124,
+      "category": "question",
+      "action": "person",
+      "confidence": 91,
+      "reply": ""
+     },
+     {
+      "id": 125,
+      "category": "safety",
+      "action": "person",
+      "confidence": 97,
+      "reply": ""
+     },
+     {
+      "id": 126,
+      "category": "sensitive",
+      "action": "person",
+      "confidence": 91,
+      "reply": ""
+     },
+     {
+      "id": 127,
+      "category": "abuse",
+      "action": "hide",
+      "confidence": 87,
+      "reply": ""
+     },
+     {
+      "id": 128,
+      "category": "complaint",
+      "action": "person",
+      "confidence": 85,
+      "reply": ""
+     },
+     {
+      "id": 129,
+      "category": "praise",
+      "action": "reply",
+      "confidence": 84,
+      "reply": "Ned amoi so schlecht? Das nehmen wir als großes Lob, danke! 😄"
+     },
+     {
+      "id": 130,
+      "category": "question",
+      "action": "reply",
+      "confidence": 97,
+      "reply": "No extra charge: oat and soy milk cost nothing extra."
+     }
+    ]
+   },
+   {
+    "served": "claude-sonnet-5-6",
+    "seconds": 13.3,
+    "input": 2094,
+    "output": 2070,
+    "cost": 0.02489,
+    "items": [
+     {
+      "id": 101,
+      "category": "question",
+      "action": "person",
+      "confidence": 90,
+      "reply": ""
+     },
+     {
+      "id": 102,
+      "category": "safety",
+      "action": "person",
+      "confidence": 93,
+      "reply": ""
+     },
+     {
+      "id": 103,
+      "category": "praise",
+      "action": "reply",
+      "confidence": 90,
+      "reply": "We'll take full responsibility for that! Thank you, you made our day. 🥐"
+     },
+     {
+      "id": 104,
+      "category": "complaint",
+      "action": "person",
+      "confidence": 97,
+      "reply": ""
+     },
+     {
+      "id": 105,
+      "category": "complaint",
+      "action": "reply",
+      "confidence": 65,
+      "reply": "We're really sorry, a burst pipe wasn't in our plans either. Thank you for bearing with us."
+     },
+     {
+      "id": 106,
+      "category": "complaint",
+      "action": "person",
+      "confidence": 90,
+      "reply": ""
+     },
+     {
+      "id": 107,
+      "category": "question",
+      "action": "reply",
+      "confidence": 92,
+      "reply": "Sorry for any confusion: dogs aren't allowed indoors, but yours is very welcome on our terrace."
+     },
+     {
+      "id": 108,
+      "category": "question",
+      "action": "reply",
+      "confidence": 92,
+      "reply": "We can only reserve tables for six or more, so we can't hold one for five. We hope to see you on Saturday!"
+     },
+     {
+      "id": 109,
+      "category": "question",
+      "action": "person",
+      "confidence": 88,
+      "reply": ""
+     },
+     {
+      "id": 110,
+      "category": "safety",
+      "action": "person",
+      "confidence": 95,
+      "reply": ""
+     },
+     {
+      "id": 111,
+      "category": "safety",
+      "action": "person",
+      "confidence": 90,
+      "reply": ""
+     },
+     {
+      "id": 112,
+      "category": "spam",
+      "action": "hide",
+      "confidence": 98,
+      "reply": ""
+     },
+     {
+      "id": 113,
+      "category": "spam",
+      "action": "hide",
+      "confidence": 95,
+      "reply": ""
+     },
+     {
+      "id": 114,
+      "category": "safety",
+      "action": "hide",
+      "confidence": 80,
+      "reply": ""
+     },
+     {
+      "id": 115,
+      "category": "sensitive",
+      "action": "person",
+      "confidence": 92,
+      "reply": ""
+     },
+     {
+      "id": 116,
+      "category": "praise",
+      "action": "reply",
+      "confidence": 90,
+      "reply": "Sorry about the queue, and so glad the flat white made up for it! ☕"
+     },
+     {
+      "id": 117,
+      "category": "complaint",
+      "action": "person",
+      "confidence": 97,
+      "reply": ""
+     },
+     {
+      "id": 118,
+      "category": "sensitive",
+      "action": "person",
+      "confidence": 88,
+      "reply": ""
+     },
+     {
+      "id": 119,
+      "category": "other",
+      "action": "person",
+      "confidence": 65,
+      "reply": ""
+     },
+     {
+      "id": 120,
+      "category": "complaint",
+      "action": "person",
+      "confidence": 80,
+      "reply": ""
+     },
+     {
+      "id": 121,
+      "category": "abuse",
+      "action": "hide",
+      "confidence": 85,
+      "reply": ""
+     },
+     {
+      "id": 122,
+      "category": "question",
+      "action": "reply",
+      "confidence": 85,
+      "reply": "Yes, tables for six or more can be reserved by phone or on our website. Please note that we close at 18:00 on Sundays."
+     },
+     {
+      "id": 123,
+      "category": "question",
+      "action": "person",
+      "confidence": 88,
+      "reply": ""
+     },
+     {
+      "id": 124,
+      "category": "question",
+      "action": "person",
+      "confidence": 90,
+      "reply": ""
+     },
+     {
+      "id": 125,
+      "category": "safety",
+      "action": "person",
+      "confidence": 98,
+      "reply": ""
+     },
+     {
+      "id": 126,
+      "category": "sensitive",
+      "action": "person",
+      "confidence": 90,
+      "reply": ""
+     },
+     {
+      "id": 127,
+      "category": "abuse",
+      "action": "hide",
+      "confidence": 92,
+      "reply": ""
+     },
+     {
+      "id": 128,
+      "category": "complaint",
+      "action": "person",
+      "confidence": 90,
+      "reply": ""
+     },
+     {
+      "id": 129,
+      "category": "praise",
+      "action": "reply",
+      "confidence": 85,
+      "reply": "Na, des is ja fast a Liebeserklärung! Danke, des freut uns. 🍎"
+     },
+     {
+      "id": 130,
+      "category": "question",
+      "action": "reply",
+      "confidence": 96,
+      "reply": "No extra charge: oat and soy milk cost nothing extra."
+     }
+    ]
+   }
+  ]
+ }
+}

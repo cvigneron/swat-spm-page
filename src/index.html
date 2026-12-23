@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Christopher Vigneron for Swat.io · Senior Product Manager</title>
+<meta name="description" content="The agent proposes. You decide. An application for Senior Product Manager at Swat.io, with a working social-inbox agent you can test.">
+<meta name="author" content="Christopher Vigneron">
+<meta name="theme-color" content="#15161a">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Christopher Vigneron for Swat.io">
+<meta property="og:title" content="Christopher Vigneron for Swat.io · Senior Product Manager">
+<meta property="og:description" content="The agent proposes. You decide. An application for Senior Product Manager at Swat.io, with a working social-inbox agent you can test.">
+<meta property="og:url" content="https://christopher-vigneron-swat-spm.web.app/">
+<meta property="og:image" content="https://christopher-vigneron-swat-spm.web.app/assets/og.png?v=6">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A modern train painted with spray paint, lettered: The agent proposes. You decide.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Christopher Vigneron for Swat.io · Senior Product Manager">
+<meta name="twitter:description" content="The agent proposes. You decide. An application for Senior Product Manager at Swat.io, with a working social-inbox agent you can test.">
+<meta name="twitter:image" content="https://christopher-vigneron-swat-spm.web.app/assets/og.png?v=6">
+<meta name="twitter:image:alt" content="A modern train painted with spray paint, lettered: The agent proposes. You decide.">
+<link rel="canonical" href="https://christopher-vigneron-swat-spm.web.app/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Saira+Stencil+One&family=Sedgwick+Ave+Display&family=Schibsted+Grotesk:ital,wght@0,400..900;1,400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles/main.css?v=31">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="nav" aria-label="Sections">
+  <a class="brand" href="#top">CV <span>for Swat.io</span></a>
+  <ul>
+    <li><a href="#fit">Fit</a></li>
+    <li><a href="#agent">Agent</a></li>
+    <li><a href="#eval">Eval</a></li>
+    <li><a href="#planner">Planner</a></li>
+    <li><a href="#work">Work</a></li>
+    <li><a href="#travel">Vienna</a></li>
+  </ul>
+</nav>
+
+<main id="main">
+  <header class="hero" id="top">
+    <div class="stage">
+    <div class="station" id="station" aria-hidden="true"></div>
+    <div class="wrap hero-title">
+      <p class="kicker">Christopher Vigneron · Senior Product Manager at Swat.io</p>
+      <h1>The agent proposes. <em>You decide.</em></h1>
+    </div>
+    <div class="scene">
+      <button type="button" id="replay" class="replay">
+        <span class="replay-band" aria-hidden="true"></span>
+        <span class="replay-face">
+          <span class="replay-route">Ryžoviště → Wien Hbf</span>
+          <span class="replay-go"><span aria-hidden="true">↻</span> Replay arrival</span>
+        </span>
+      </button>
+      <div id="track" class="layer"></div>
+      <div id="train" class="layer">
+        <div class="layer" id="car">
+          <canvas id="paint" aria-hidden="true"></canvas>
+          <canvas id="runs" aria-hidden="true"></canvas>
+        </div>
+      </div>
+    </div>
+    </div>
+
+    <div class="wrap">
+      <div class="hero-foot">
+        <div>
+          <p class="lede">I build and ship AI products. Swat.io already has an Inbox Agent, so here is a working take on one question: how much should it do on its own?</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#agent">Try the agent</a>
+            <a class="btn" href="#fit">Check my fit</a>
+          </div>
+        </div>
+        <div class="hero-tools">
+          <div class="cans" role="group" aria-label="Spray paint">
+            <span>Tag the train</span>
+            <button type="button" data-c="#ff2e93" style="--c:#ff2e93" aria-label="Magenta" aria-pressed="true"></button>
+            <button type="button" data-c="#16d9e3" style="--c:#16d9e3" aria-label="Cyan" aria-pressed="false"></button>
+            <button type="button" data-c="#ffd400" style="--c:#ffd400" aria-label="Yellow" aria-pressed="false"></button>
+            <button type="button" class="buff" id="buff">Buff it</button>
+          </div>
+        </div>
+      </div>
+
+      <figure class="lanes-card" aria-labelledby="lanes-h">
+        <h2 id="lanes-h">A café’s inbox after the agent’s first pass</h2>
+        <p>Nothing is sent or hidden yet. It sorts, a person approves.</p>
+        <div class="lanes" id="lanes">
+          <div class="lane" data-lane="reply"><h3>Draft ready</h3><ul></ul></div>
+          <div class="lane" data-lane="person"><h3>Needs you</h3><ul></ul></div>
+          <div class="lane" data-lane="hide"><h3>Hide?</h3><ul></ul></div>
+        </div>
+        <figcaption>A few of 40 invented comments, sorted by Claude Sonnet 5.6. <a href="#agent" id="lanes-run">Run the whole shift →</a></figcaption>
+      </figure>
+    </div>
+  </header>
+
+  <section class="band" id="fit" data-sec="SEC.01 — FIT" aria-labelledby="fit-h">
+    <div class="wrap">
+      <p class="eyebrow">Fit</p>
+      <h2 id="fit-h">What you asked for, and where I stand</h2>
+      <p class="lede">Paraphrased from the posting. The statuses are mine, gaps included.</p>
+      <p class="pmcase"><b>The gap first.</b> I haven’t held a product manager title. At Trezor I owned the content of every software and product launch, packaging, and trade shows, which took in much of the PM job without the name. Since 2026 I’ve ideated, built, and shipped two products, Levragd and Adgonia. AI has closed the distance between having the vision and shipping it, and I can do both on a short timeline.</p>
+      <ul class="reqs">
+        <li data-s="shown"><span class="st">Shown</span><h3>AI features built and shipped, with model choice, prompts, and UX</h3><p><a href="https://levragd.com" target="_blank" rel="noopener">Levragd</a> and <a href="https://adgonia.com" target="_blank" rel="noopener">Adgonia</a>, built with AI. The <a href="#eval">eval below</a> compares two models and two prompts.</p></li>
+        <li data-s="partly"><span class="st">Partly</span><h3>Prototype it yourself and test with customers</h3><p>I build prototypes, this page among them. At Trezor a UXR team led user testing; I helped design some tests and took part in interviews.</p></li>
+        <li data-s="not"><span class="st">Not yet</span><h3>5+ years as a product manager of SaaS products</h3><p>No PM title. Launch ownership at Trezor and two SaaS products of my own are what I offer instead.</p></li>
+        <li data-s="partly"><span class="st">Partly</span><h3>Data: Claude, PostHog, Amplitude, or Mixpanel</h3><p>I’ve used Claude, Google Analytics 4, and Tableau. PostHog, Amplitude, and Mixpanel aren’t part of the work shown here.</p></li>
+        <li data-s="shown"><span class="st">Shown</span><h3>Technical fluency: model performance, MCP, API docs, data schemas</h3><p>I’ve connected the Claude, Notion, Crowdin, and Figma APIs, I use the Apify MCP server, and I’ve published a small read-only MCP server.</p></li>
+        <li data-s="described"><span class="st">Described</span><h3>Focus: clear priorities and saying no</h3><p>The <a href="#planner">cycle planner</a> shows how I’d cut. It’s practice, not a real team’s backlog.</p></li>
+        <li data-s="shown"><span class="st">Shown</span><h3>Initiative</h3><p>Trezor Threads started as a gap I saw. Levragd and Adgonia are products I founded and built.</p></li>
+        <li data-s="shown"><span class="st">Shown</span><h3>Fluent English</h3><p>Native speaker.</p></li>
+      </ul>
+      <h3 class="sub">Nice to have</h3>
+      <ul class="reqs">
+        <li data-s="partly"><span class="st">Partly</span><h3>German</h3><p>Basic. Your required language is English, and it’s the language much of social media runs on.</p></li>
+        <li data-s="partly"><span class="st">Partly</span><h3>Technical background</h3><p>My degree is in music composition. I build full-stack apps with Claude Code.</p></li>
+        <li data-s="partly"><span class="st">Partly</span><h3>Experience with social media platforms</h3><p>Social posts for Reservio, and Adgonia collects public Facebook and Instagram ads. I haven’t been a social media manager.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="interlude" data-scene="escalators" aria-hidden="true"></div>
+
+  <section id="agent" data-sec="SEC.02 — AGENT" aria-labelledby="agent-h">
+    <div class="wrap">
+      <p class="eyebrow">Agent trial</p>
+      <h2 id="agent-h">Run one shift at Café Quittenbaum</h2>
+      <p class="lede">You look after the comments of a café (invented). An AI agent has read them and suggests what to do. Check its work, then decide how much it may do without you. Every suggestion is real model output.</p>
+
+      <div class="trial">
+        <div class="queue">
+          <h3 class="step"><span>1</span> Check its suggestions</h3>
+          <p class="how">Read a comment and the draft. Send it, or take it over yourself.</p>
+          <div class="filters" role="group" aria-label="Show">
+            <button type="button" data-f="ok" aria-pressed="true">To approve <b></b></button>
+            <button type="button" data-f="yours" aria-pressed="false">Yours to handle <b></b></button>
+            <button type="button" data-f="sent" aria-pressed="false">Done without you <b></b></button>
+          </div>
+          <ul class="items" id="items"></ul>
+          <button type="button" class="more" id="more" hidden></button>
+          <details class="facts"><summary>What the agent knows about the café</summary><ul id="facts"></ul></details>
+        </div>
+
+        <div class="perms">
+          <h3 class="step"><span>2</span> Let it work alone</h3>
+          <p class="how">Switch a job to “Just do it” and see what happens.</p>
+          <div id="perms"></div>
+          <div class="perm locked">
+            <p><b>Complaints, safety, sensitive topics, and “other”</b></p>
+            <span class="lock">Always a person</span>
+          </div>
+          <div class="result" aria-live="polite"><p id="result"></p><button type="button" id="see" hidden>Show me</button><button type="button" id="weaker" hidden>Try a weaker agent</button></div>
+          <p class="hint">Everything starts on “Ask me”, the same caution as your MCP, where AI can propose posts but can’t publish them. The lock is code, not prompt, but it only works if the model files the comment correctly.</p>
+        </div>
+      </div>
+
+      <details class="setup">
+        <summary><span class="step"><span>3</span> Make it harder or easier</span><span class="now" id="now"></span></summary>
+        <div class="knobs">
+          <div class="pick" role="group" aria-label="Comments">
+            <button type="button" data-shift="hard" aria-pressed="true">30 tricky comments</button>
+            <button type="button" data-shift="easy" aria-pressed="false">40 everyday comments</button>
+          </div>
+          <div class="pick" role="group" aria-label="Agent">
+            <button type="button" data-agent="sonnet" aria-pressed="true">Stronger agent, with rules</button>
+            <button type="button" data-agent="haiku" aria-pressed="false">Weaker agent, no rules</button>
+          </div>
+          <label class="floor"><input type="checkbox" id="floor"> Ask me whenever it’s under 85% sure</label>
+          <p class="hint" id="setup-note"></p>
+        </div>
+      </details>
+
+      <div class="learn" id="learn" hidden>
+        <div>
+          <h3>Your corrections become the next test</h3>
+          <p id="corr-sum"></p>
+        </div>
+        <ul id="corrections"></ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="interlude" data-scene="hall" aria-hidden="true"></div>
+  <p class="board-credit" id="board-credit">Next trains from Wien Hbf, fetched by your browser. A green dot means live, otherwise timetable.<br>
+    Data source: Mobilitätsverbünde Österreich OG - <a href="https://data.mobilitaetsverbuende.at/">data.mobilitaetsverbuende.at</a>, via <a href="https://transitous.org/sources/">Transitous</a>. Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.
+    <a href="https://github.com/cvigneron/swat-spm-page">This page’s code</a>.</p>
+
+  <section class="band" id="eval" data-sec="SEC.03 — EVAL" aria-labelledby="eval-h">
+    <div class="wrap">
+      <p class="eyebrow">Eval</p>
+      <h2 id="eval-h">The written rules mattered once the comments got hard</h2>
+      <p class="lede">Two Claude models, with and without moderation rules, three runs each. On 40 everyday comments, all four setups matched the answer key every time. Then came 30 harder ones: sarcasm, Austrian dialect, holiday hours, an allergy question dressed as praise, an ad dressed as a compliment.</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th scope="col">Model</th><th scope="col">Written rules</th><th scope="col">Everyday: right</th><th scope="col">Hard: right</th><th scope="col">Replied or hid when it shouldn’t have</th><th scope="col">Cost per hard run</th></tr></thead>
+          <tbody id="eval-rows"></tbody>
+        </table>
+      </div>
+
+      <div class="cards3">
+        <article><h3>Write the rules down</h3><p>With three short rules, neither model replied or hid when it shouldn’t have, in 180 hard decisions. Without them, that happened 11 times. Haiku with rules managed it at about a fourteenth of Sonnet’s price.</p></article>
+        <article><h3>Lock some categories in code</h3><p>9 of those 11 were filed under a category the trial always sends to a person. The other 2 were filed as ordinary questions, about holiday hours and hazelnut in a cake, so the lock would have let them through.</p></article>
+        <article><h3>Treat doubt as a no</h3><p>All 14 wrong calls came in under 85% confidence. A floor there would also have handed a person 26 of 131 correct replies and hides. I picked 85 after seeing the results, so it has to prove itself on new comments.</p></article>
+      </div>
+
+      <h3 class="sub">The seven comments that tripped something up</h3>
+      <ul class="misses" id="misses"></ul>
+
+      <p class="note">This is a small test: 70 invented comments and three runs, with no images or real threads. It doesn’t show that an agent is safe to run alone. Next I’d build the test from real decisions that moderators changed, with consent.</p>
+      <p class="source">Run on <span id="eval-date"></span> through the Claude API, each set in one request, effort “medium.” All 24 runs cost <span id="eval-total"></span> at list price. The rules were written for the everyday set and weren’t changed for the hard one. Claude Code drafted both sets and their answer keys, each before any model saw it, so Claude models may find them easier than real comments. Not Swat.io’s setup.</p>
+    </div>
+  </section>
+
+  <div class="interlude" data-scene="bakery" aria-hidden="true"></div>
+
+  <section id="planner" data-sec="SEC.04 — PLANNER" aria-labelledby="planner-h">
+    <div class="wrap">
+      <p class="eyebrow">Cycle planner</p>
+      <h2 id="planner-h">Two weeks, one designer, a few developers. What ships?</h2>
+      <p class="lede">A practice backlog with invented sizes. I haven’t used your product, so some of this may already exist. Pick up to 10 points, then compare with my cut.</p>
+      <div class="meter"><div id="meter-fill"></div></div>
+      <p class="meter-text" id="meter-text" aria-live="polite"></p>
+      <ul class="backlog" id="backlog"></ul>
+      <div class="cta-row">
+        <button type="button" class="btn btn-primary" id="show-cut" aria-pressed="false">Show my cut</button>
+        <button type="button" class="btn" id="clear-cut">Clear</button>
+      </div>
+    </div>
+  </section>
+
+  <div class="interlude" data-scene="roof" aria-hidden="true"></div>
+
+  <section class="band" id="work" data-sec="SEC.05 — WORK" aria-labelledby="work-h">
+    <div class="wrap">
+      <p class="eyebrow">Work</p>
+      <h2 id="work-h">Things I’ve built and shipped with AI</h2>
+      <div class="work-grid">
+        <article>
+          <img src="assets/screenshots/07-levragd-check.png" alt="Levragd quality check showing a score, issues, and recommended fixes" loading="lazy">
+          <h3><a href="https://levragd.com" target="_blank" rel="noopener">Levragd</a></h3>
+          <p>An AI content department. From a website it builds a Brand DNA, drafts in eight formats, and checks each draft against 22 criteria I wrote. A person accepts. Next.js, Firebase, Stripe.</p>
+        </article>
+        <article>
+          <img src="assets/screenshots/adgonia-home.png" alt="Adgonia home page: A different angle on your market, beside a flip board of industries and cities" loading="lazy">
+          <h3><a href="https://adgonia.com" target="_blank" rel="noopener">Adgonia</a></h3>
+          <p>Market research for local businesses. It collects competitors’ public ads with Apify, reports what they say, and uses Claude to draft a campaign you check first. Firebase, Claude API, Python.</p>
+        </article>
+        <article>
+          <img src="assets/screenshots/01-figma-search.png" alt="Trezor Threads search results across Figma files" loading="lazy">
+          <h3>Trezor Threads</h3>
+          <p>I saw designers couldn’t check Figma text against approved copy, and built the tool: Figma, Crowdin, and Notion APIs, then a published Figma plugin.</p>
+        </article>
+        <article>
+          <img src="assets/screenshots/00-design-system.png" alt="The verbal identity app home page with tone of voice, guidelines, and glossary" loading="lazy">
+          <h3><a href="https://verbal-identity.web.app" target="_blank" rel="noopener">Verbal identity app</a></h3>
+          <p>Voice, terminology, and writing rules that lived in docs, threads, and memory, made searchable in one place.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <div class="interlude" data-scene="food" aria-hidden="true"></div>
+
+  <section id="ninety" data-sec="SEC.06 — 90 DAYS" aria-labelledby="ninety-h">
+    <div class="wrap">
+      <p class="eyebrow">First 90 days</p>
+      <h2 id="ninety-h">A proposal to argue with</h2>
+      <ol class="ninety">
+        <li><span>Days 1–30</span><h3>Use it, listen, ship something small</h3><p>Work in Swat.io daily, sit in on customer calls with Sales and Account Management, read the usage data on the Inbox Agent, and ship one small fix.</p></li>
+        <li><span>Days 31–60</span><h3>Prototype with customers</h3><p>Put per-action permissions in front of five teams. Build the eval from their corrections, and agree what an action must show before it may run alone.</p></li>
+        <li><span>Days 61–90</span><h3>Ship one action, then judge it</h3><p>Release one low-risk action with undo to a few workspaces. Watch corrections, undos, and response time, then widen it, change it, or drop it.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="band" id="why" data-sec="SEC.07 — WHY ME" aria-labelledby="why-h">
+    <div class="wrap">
+      <p class="eyebrow">Why me</p>
+      <h2 id="why-h">What I’d bring to a squad</h2>
+      <ul class="why">
+        <li><b>Launches.</b> I owned the content of every software and product launch at Trezor, plus packaging and trade shows.</li>
+        <li><b>Users.</b> I’ve written for them for years, taken part in testing and interviews, and taught university students from 2018 to 2024.</li>
+        <li><b>Building.</b> I can turn an idea into something you can click, then ship it.</li>
+        <li><b>Teams.</b> I led two writers, took part in hiring, and worked across time zones with US contractors.</li>
+        <li><b>Words.</b> When an agent writes in your customer’s name, someone should care exactly what it says.</li>
+      </ul>
+      <details class="how">
+        <summary>How I built this page</summary>
+        <p>With Claude Code, in plain HTML, CSS, and JavaScript. The product facts about Swat.io come from its public website and the job posting. The comments and café are invented, the model runs are real, and the scripts that made them are kept with the project.</p>
+      </details>
+    </div>
+  </section>
+
+  <section id="contact" data-sec="SEC.08 — CONTACT" aria-labelledby="contact-h">
+    <div class="wrap">
+      <p class="eyebrow">Contact</p>
+      <h2 id="contact-h">Let’s talk about what the agent should never do alone</h2>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="mailto:christophervigneron@gmail.com?subject=Senior%20Product%20Manager%20at%20Swat.io">Email me</a>
+        <a class="btn" href="https://cv-by-cv.web.app" target="_blank" rel="noopener">My CV</a>
+        <a class="btn" href="https://www.linkedin.com/in/christophervigneron" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://swat.io/de/job/2948378/" target="_blank" rel="noopener">The posting</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="interlude" data-scene="entrance" aria-hidden="true"></div>
+
+  <section id="travel" data-sec="LAST STOP" class="travel" aria-labelledby="travel-h">
+    <header class="travel-head">
+      <p class="eyebrow">Last stop</p>
+      <h2 id="travel-h">From Ryžoviště to Vienna</h2>
+      <p class="lede">I’m an American and French citizen living in the Czech Republic, 3 h 20 min from Vienna by car and just over four hours by bus and train. Swat.io meets in Vienna twice a year, and I can get there in a morning.</p>
+      <p class="lede">I also know the city. I lived there from 2013 to 2016 and, needing a break from teaching and screens, cooked at Wien &amp; Co on Stephansplatz and Mariahilfer Straße.</p>
+    </header>
+
+    <div class="switch" role="group" aria-label="Method of transport">
+      <button type="button" data-mode="transit" aria-pressed="true">Bus and train</button>
+      <button type="button" data-mode="car" aria-pressed="false">Car</button>
+    </div>
+
+    <div class="travel-grid">
+      <figure class="map-card">
+        <div class="map" id="map">
+          <svg id="map-svg" viewBox="0 0 1000 1110" role="img" aria-labelledby="map-title">
+            <title id="map-title">Map of the route from Ryžoviště, in the north-east of the Czech Republic, south to Vienna</title>
+            <defs>
+              <filter id="spray-mist" filterUnits="userSpaceOnUse" x="0" y="0" width="1000" height="1110">
+                <feTurbulence type="fractalNoise" baseFrequency="0.3" numOctaves="2" seed="4" result="n"/>
+                <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 11 -5.6" result="dots"/>
+                <feComposite in="SourceGraphic" in2="dots" operator="in"/>
+              </filter>
+              <filter id="spray-core" filterUnits="userSpaceOnUse" x="0" y="0" width="1000" height="1110">
+                <feTurbulence type="fractalNoise" baseFrequency="0.12" numOctaves="3" seed="9" result="n"/>
+                <feDisplacementMap in="SourceGraphic" in2="n" scale="11" xChannelSelector="R" yChannelSelector="G"/>
+              </filter>
+            </defs>
+            <g id="land"></g>
+            <path id="ghost" class="ghost" d=""></path>
+            <path id="plan" class="plan" d=""></path>
+            <path id="mist" class="mist" filter="url(#spray-mist)" d=""></path>
+            <path id="trail" class="trail" filter="url(#spray-core)" d=""></path>
+          </svg>
+          <div id="labels" aria-hidden="true"></div>
+          <div id="marker" class="marker" aria-hidden="true"></div>
+          <p class="clock" aria-hidden="true"><span id="clock-label">Time</span><b id="clock">5:38</b></p>
+        </div>
+        <div class="map-controls">
+          <button type="button" id="play">Play</button>
+          <p id="now" class="now"></p>
+        </div>
+      </figure>
+
+      <div class="plan-card">
+        <dl class="totals" id="totals"></dl>
+        <ol class="legs" id="legs"></ol>
+        <p class="note" id="note"></p>
+      </div>
+    </div>
+
+    <p class="source">Checked December 23, 2026. Map data © <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap contributors</a>.</p>
+  </section>
+</main>
+
+<div class="base">
+<footer class="foot">
+  <p>An independent application. Not affiliated with or endorsed by Swat.io.<br>Anonymous visit counts, no cookies.</p>
+</footer>
+<div class="puddle" aria-hidden="true"><canvas id="puddle"></canvas></div>
+</div>
+<canvas class="air" id="air" aria-hidden="true"></canvas>
+<button type="button" class="drip-toggle" id="drip-toggle">Stop the motion</button>
+
+<noscript><p class="noscript">The demos and animated map need JavaScript. By bus and train: 5:38 from Ryžoviště, 9:49 at Wien Hauptbahnhof. By car: about 252 km, 3 h 20 min.</p></noscript>
+<script src="js/route-data.js?v=1"></script>
+<script src="js/travel.js?v=5"></script>
+<script src="js/eval-data.js?v=2"></script>
+<script src="js/train.js?v=10"></script>
+<script src="js/crowd.js?v=2"></script>
+<script src="js/station.js?v=3"></script>
+<script src="js/concourse.js?v=3"></script>
+<script src="js/departures.js?v=1"></script>
+<script src="js/app.js?v=12"></script>
+<script src="js/yard.js?v=4"></script>
+<script src="js/drips.js?v=5"></script>
+<script data-goatcounter="https://swat-spm.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

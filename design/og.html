@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>OG image source, 1200 x 630</title>
+<!-- Source for src/assets/og.png. See the README for the command that renders it. -->
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@600&family=Saira+Stencil+One&family=Sedgwick+Ave+Display&family=Schibsted+Grotesk:wght@500;700&display=block" rel="stylesheet">
+<link rel="stylesheet" href="../src/styles/main.css">
+<style>
+  html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
+  body { position: relative; }
+  .words { position: absolute; z-index: 2; top: 34px; left: 44px; }
+  .stage { position: absolute; top: 0; left: 0; width: 1200px; height: 580px; padding: 0; }
+  .kicker { font-size: 19px; }
+  h1 { margin: 22px 0 0; font-size: 96px; line-height: 1; -webkit-text-stroke-width: 11px; text-shadow: 8px 9px 0 var(--tunnel); }
+  h1 em { display: block; }
+  .stage .scene { position: absolute; left: 0; top: 270px; width: 1200px; height: 310px; margin: 0; }
+  #over { position: absolute; z-index: 5; inset: 0; }
+  .site { position: absolute; z-index: 6; left: 44px; bottom: 14px; margin: 0; color: #15161a; font: 600 19px var(--mono); }
+</style>
+</head>
+<body>
+  <button id="buff" hidden></button>
+  <div class="words">
+    <p class="kicker">Christopher Vigneron · Senior Product Manager at Swat.io</p>
+    <h1>The agent proposes. <em>You decide.</em></h1>
+  </div>
+  <div class="stage">
+    <div class="station" id="station" data-still="1" data-signs="0.73" data-board="0.545"></div>
+    <div class="scene">
+      <div id="track" class="layer"></div>
+      <div id="train" class="layer"><div class="layer" id="car"><canvas id="paint"></canvas></div></div>
+    </div>
+  </div>
+  <canvas id="over" width="1200" height="630"></canvas>
+  <p class="site">christopher-vigneron-swat-spm.web.app</p>
+<script src="../src/js/train.js"></script>
+<script src="../src/js/station.js"></script>
+<script src="../src/js/yard.js"></script>
+<script>
+  var seed = 11;
+  function rand() { seed = (seed * 16807) % 2147483647; return seed / 2147483647; }
+  function dot(g, x, y, r) { g.beginPath(); g.arc(x, y, r, 0, 6.2832); g.fill(); }
+  /* Paint falling from the top edge, and the splats it leaves on the ground. */
+  var over = document.getElementById('over').getContext('2d');
+  [[905, '#ff2e93', 92], [1040, '#16d9e3', 236], [1128, '#ffd400', 148]].forEach(function (d) {
+    over.fillStyle = d[1];
+    over.fillRect(d[0] - 2, 0, 4, d[2]);
+    over.fillRect(d[0] - 4, d[2] * 0.4, 8, d[2] * 0.6);
+    dot(over, d[0], d[2], 8);
+  });
+  [[560, '#ff4d00', 26], [640, '#8b5cf6', 20], [745, '#16d9e3', 30], [840, '#a6e22e', 22], [920, '#ff2e93', 38], [1005, '#ffd400', 26], [1075, '#16d9e3', 34], [1150, '#ff4d00', 30]].forEach(function (s) {
+    var x = s[0], r = s[2], y = 630 - r * 0.45;
+    over.fillStyle = s[1];
+    over.beginPath();
+    for (var i = 0; i < 18; i++) {
+      var a = i / 18 * 6.2832, k = 0.7 + rand() * 0.7;
+      over.lineTo(x + Math.cos(a) * r * 1.4 * k, y + Math.sin(a) * r * 0.6 * k);
+    }
+    over.fill();
+    for (var n = 0; n < 16; n++) {
+      var b = 3.1416 + rand() * 3.1416, m = r * (1.1 + rand() * 1.5);
+      dot(over, x + Math.cos(b) * m * 1.2, y + Math.sin(b) * m * 0.8, 1 + rand() * rand() * 6);
+    }
+  });
+</script>
+</body>
+</html>
