@@ -67,13 +67,14 @@
   var VERB = { reply: 'Reply', hide: 'Hide', person: 'Needs you' };
   var LOCKED = ['complaint', 'safety', 'sensitive', 'other'];
   var AGENTS = { sonnet: 'Sonnet with rules', haiku: 'Haiku without rules' };
-  var SHIFTS = { hard: '30 tricky comments', easy: '40 everyday comments' };
   var NOTES = {
     sonnet: 'Sonnet 5.6 with the written rules, first of three runs.',
     haiku: 'Haiku 5.5 without the written rules, its worst of three runs.'
   };
   var level = {}, done = {}, corrected = {}, filter = 'ok', all = false, FEW = 2;
   var shift = 'hard', agent = 'sonnet', floor = false;
+  /* Beside card 3 the comments scroll in their card. On a phone a few show, then "Show all". */
+  var wide = window.matchMedia('(min-width: 861px)');
 
   function items() { return D.agents[agent][shift]; }
   function key(c) { return agent + ':' + c.id; }
@@ -173,15 +174,15 @@
     list.textContent = '';
     var shown = items().filter(function (c) { return stateOf(c) === filter; })
       .sort(function (a, b) { return wrong(b) - wrong(a) || a.id - b.id; });
-    shown.slice(0, all ? shown.length : FEW).forEach(function (c) { list.appendChild(item(c)); });
+    shown.slice(0, all || wide.matches ? shown.length : FEW).forEach(function (c) { list.appendChild(item(c)); });
     if (!shown.length) {
-      list.appendChild(el('li', 'empty', { ok: 'All checked. Now try step 2.', yours: 'Nothing is left for you.', sent: 'Nothing happens without you yet. Try step 2.' }[filter]));
+      list.appendChild(el('li', 'empty', { ok: 'All checked. Now try step 3.', yours: 'Nothing is left for you.', sent: 'Nothing happens without you yet. Try step 3.' }[filter]));
     }
     list.scrollTop = top;
-    $('more').hidden = shown.length <= FEW;
+    $('more').hidden = wide.matches || shown.length <= FEW;
     $('more').textContent = all ? 'Show fewer' : 'Show all ' + shown.length;
 
-    /* What step 2 did, said next to the switches. */
+    /* What step 3 did, said next to the switches. */
     var auto = KINDS.some(function (k) { return level[k.key] === 'auto'; });
     var line = !n.sent ? (auto ? 'Nothing here fits the jobs you switched on.' : 'Right now nothing happens without you.')
       : 'The agent did ' + n.sent + ' without you. ' + (bad ? bad + (bad === 1 ? ' was a mistake.' : ' were mistakes.') : 'No mistakes in this run.');
@@ -189,7 +190,6 @@
     $('result').parentNode.classList.toggle('bad', bad > 0);
     $('see').hidden = !n.sent;
     $('weaker').hidden = !n.sent || bad > 0 || agent !== 'sonnet';
-    $('now').textContent = SHIFTS[shift] + ' · ' + AGENTS[agent] + (floor ? ' · asks when unsure' : '');
 
     var keys = Object.keys(corrected);
     var cl = $('corrections');
@@ -227,8 +227,7 @@
   $('floor').checked = false;
   $('floor').addEventListener('change', function () { floor = this.checked; render(); count('floor ' + (floor ? 'on' : 'off')); });
   $('setup-note').textContent = NOTES[agent];
-  // Beside card 2 there is room to show card 3 open. On a phone it stays folded.
-  if (window.matchMedia('(min-width: 861px)').matches) $('agent').querySelector('.setup').open = true;
+  wide.addEventListener('change', render);
   render();
 
   /* ---------- Eval ---------- */

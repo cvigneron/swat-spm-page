@@ -157,7 +157,7 @@ main > section:not(.travel) { position: relative; padding: 72px 0; }
 }
 
 /* A sheet of paper with a hard shadow. */
-.perms, .queue, .cards3 article, .ninety li, .misses li, .work-grid article, .backlog button, .table-wrap, .map-card, .plan-card {
+.setup, .perms, .queue, .cards3 article, .ninety li, .misses li, .work-grid article, .backlog button, .table-wrap, .map-card, .plan-card {
   border: 2px solid var(--ink); border-radius: 3px; background: var(--paper); box-shadow: 6px 6px 0 #14141426;
 }
 
@@ -180,34 +180,31 @@ main > section:not(.travel) { position: relative; padding: 72px 0; }
 .step { display: flex; gap: 10px; align-items: center; margin: 0; font: 400 21px/1.2 var(--stencil); text-transform: uppercase; }
 .step > span { display: grid; flex: none; width: 30px; height: 30px; place-items: center; border-radius: 50%; background: var(--ink); color: var(--yellow); font-size: 17px; }
 .how { margin: 8px 0 14px; font-size: 15px; }
-.setup { border: 3px solid var(--ink); border-radius: 3px; background: var(--paper); }
-.setup summary { display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: center; padding: 14px 16px; cursor: pointer; list-style: none; }
-.setup summary::-webkit-details-marker { display: none; }
-.setup summary::after { content: "+"; margin-left: auto; font: 400 28px/1 var(--stencil); }
-.setup[open] summary::after { content: "–"; }
-.setup .now { font-size: 13.5px; color: var(--muted); }
-.knobs { display: flex; flex-wrap: wrap; gap: 12px 18px; align-items: center; padding: 0 16px 14px; }
-.knobs .hint { flex-basis: 100%; margin: 0; }
+.setup, .perms, .queue { padding: 16px; }
+.setup-head { display: flex; flex-wrap: wrap; gap: 6px 18px; align-items: center; }
+.setup-head .how { margin: 0; }
+.knobs { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; margin-top: 14px; }
+.setup .hint { margin: 10px 0 0; }
 @media (max-width: 560px) { .knobs .pick { display: flex; flex-direction: column; width: 100%; } }
 .pick { display: inline-flex; flex-wrap: wrap; border: 3px solid var(--ink); border-radius: 3px; background: var(--paper); }
 .pick button { min-height: 40px; padding: 4px 16px; border: 0; background: none; color: var(--ink); font-size: 14px; font-weight: 700; }
 .pick button[aria-pressed="true"] { background: var(--ink); color: #fff; }
+.setup .pick button { padding: 4px 10px; font-size: 13px; }
 .floor { display: inline-flex; gap: 8px; align-items: center; min-height: 36px; font-size: 14px; font-weight: 700; }
 .floor input { width: 18px; height: 18px; accent-color: var(--ink); }
-/* Card 3 sits under card 1, beside the taller card 2. In one column they read 1, 2, 3. */
-.trial { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr); grid-template-rows: auto 1fr; gap: 22px; margin-top: 22px; align-items: start; }
-.trial > .queue { grid-area: 1 / 1; }
-.trial > .perms { grid-area: 1 / 2 / span 2; }
-.trial > .setup { grid-area: 2 / 1; }
-/* Compact, so that open it fills the gap and ends level with card 2. */
-.trial > .setup[open] { align-self: stretch; }
-.trial .setup[open] summary { padding: 10px 16px 8px; }
-.trial .setup[open] .now { display: none; }
-.trial .knobs { gap: 8px; padding-bottom: 10px; }
-.trial .knobs .pick button { min-height: 34px; padding: 3px 9px; font-size: 13px; }
-.trial .knobs .floor { gap: 6px; min-height: 34px; font-size: 13.5px; }
-.trial .knobs .hint { line-height: 1.4; }
-.perms, .queue { padding: 16px; }
+.setup .floor { font-size: 13.5px; }
+/* Step 1 runs across the top. Steps 2 and 3 share one height, set by card 3, so no toggle moves them. */
+.trial { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr); gap: 22px; margin-top: 22px; align-items: start; }
+.trial > .setup { grid-column: 1 / -1; }
+@media (min-width: 861px) {
+  /* Size containment keeps the comments from stretching the row: they scroll inside instead. */
+  .trial > .queue { display: flex; flex-direction: column; align-self: stretch; contain: size; }
+  .queue > * { flex: none; }
+  .queue > .items { flex: 1 1 0; min-height: 0; max-height: none; border-bottom: 2px solid var(--line);
+    background: linear-gradient(transparent, var(--paper) 70%) bottom / 100% 36px no-repeat local, radial-gradient(farthest-side at 50% 100%, #14141440, transparent) bottom / 100% 14px no-repeat scroll; }
+  .queue .facts { margin-top: 10px; }
+  .queue .facts ul { max-height: 220px; margin-bottom: 0; overflow-y: auto; }
+}
 .perm { margin: 0; padding: 12px 0; border: 0; border-top: 2px dashed var(--line); }
 .perm legend, .perm p { float: left; width: 100%; margin: 0 0 8px; padding: 0; font-size: 15px; font-weight: 650; }
 .seg { display: flex; clear: both; border: 2px solid var(--ink); border-radius: 3px; overflow: hidden; }
@@ -225,7 +222,8 @@ summary { cursor: pointer; font-weight: 700; }
 .filters b { margin-left: 4px; }
 .more { width: 100%; min-height: 38px; margin: 4px 0 10px; border: 2px dashed var(--ink); border-radius: 3px; background: none; color: var(--ink); font-size: 14px; font-weight: 700; }
 .more[hidden] { display: none; }
-.result { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 14px 0 0; padding: 12px; border-radius: 3px; background: var(--tunnel); color: #fff; }
+/* Holds room for two lines and the buttons, whatever the result says. */
+.result { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; align-content: center; min-height: 122px; margin: 14px 0 0; padding: 12px; border-radius: 3px; background: var(--tunnel); color: #fff; }
 .result p { flex-basis: 100%; margin: 0; font-weight: 700; }
 .result button { min-height: 34px; padding: 4px 12px; border: 2px solid #fff; border-radius: 3px; background: none; color: #fff; font-size: 13.5px; font-weight: 700; }
 .result button[hidden] { display: none; }
@@ -369,8 +367,6 @@ tbody th { white-space: nowrap; }
 /* ---------- Narrower screens ---------- */
 @media (max-width: 860px) {
   .trial, .learn, .cards3, .ninety, .misses { grid-template-columns: minmax(0, 1fr); }
-  .trial { grid-template-rows: none; }
-  .trial > .queue, .trial > .perms, .trial > .setup { grid-area: auto; }
 }
 @media (max-width: 780px) {
   .travel-grid { grid-template-columns: minmax(0, 1fr); }
