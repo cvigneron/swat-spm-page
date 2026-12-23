@@ -51,6 +51,8 @@ button:focus-visible, a:focus-visible, summary:focus-visible, input:focus-visibl
 /* ---------- Station life: crowd.js draws the people, concourse.js the scenes between sections ---------- */
 .interlude { position: relative; height: clamp(230px, 23vw, 320px); overflow: hidden; contain: layout paint; border-block: 4px solid var(--ink); background: #d5d8d9; font-family: var(--mono); }
 .interlude > svg { position: absolute; top: 0; left: 0; display: block; }
+/* The view from outside is taller, to give Vienna's skyline some sky. */
+.interlude[data-scene="roof"] { height: clamp(280px, 27vw, 380px); }
 /* Its room is kept while it's out of sight, so nothing jumps when the live trains arrive. */
 .board-credit { visibility: hidden; margin: 0; padding: 7px 16px 0; font-size: 12px; line-height: 1.45; color: var(--muted); text-align: center; }
 .board-credit.on { visibility: visible; }

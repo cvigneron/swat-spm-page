@@ -381,6 +381,130 @@
     passers(el, [[4, 1, 0.14, 0.62], [6, -1, 0.5, 0.56], [1, 1, 0.82, 0.7]], h - 8, tall, small);
   }
 
+  /* ---------- Vienna beyond the station ---------- */
+  /* Each landmark stands with its feet at `base`, is `tall` high and `s` wide per unit. */
+  function filled(d, colour) { return path(d, colour, 1, 'style="fill:' + colour + '"'); }
+  function spire(x, foot, half, tip, colour) { return poly([[x - half, foot], [x, tip], [x + half, foot]], colour); }
+
+  function rathaus(x, base, tall, s) {
+    var stone = '#b7a184', roof = '#566b64', o = rect(x - 34 * s, base - tall * 0.44, 68 * s, tall * 0.44, stone), i;
+    [-31, -18, 18, 31].forEach(function (d) {
+      var h = tall * (Math.abs(d) > 20 ? 0.55 : 0.64);
+      o += rect(x + (d - 3.5) * s, base - h, 7 * s, h, stone) + spire(x + d * s, base - h, 4.5 * s, base - h - tall * 0.13, roof);
+    });
+    for (i = -27; i <= 27; i += 9) o += line(x + i * s, base - tall * 0.38, x + i * s, base - tall * 0.22, '#7d6c55', 2.4 * s);
+    o += rect(x - 6.5 * s, base - tall * 0.74, 13 * s, tall * 0.74, '#c3ae91') + circle(x, base - tall * 0.63, 3.6 * s, '#f4f1e8') +
+      spire(x, base - tall * 0.74, 8 * s, base - tall * 0.96, roof);
+    return o + line(x, base - tall * 0.95, x, base - tall, '#3a4048', 1.5) + circle(x, base - tall, 1.8 * s, '#3a4048');
+  }
+
+  /* The twin openwork spires of the Votivkirche. */
+  function votiv(x, base, tall, s) {
+    var stone = '#cdc5b1', edge = '#8b8270';
+    var o = rect(x - 13 * s, base - tall * 0.46, 26 * s, tall * 0.46, stone) + spire(x, base - tall * 0.46, 13 * s, base - tall * 0.64, '#66786f') +
+      circle(x, base - tall * 0.4, 5.5 * s, '#55636f', 'stroke="' + edge + '" stroke-width="2"');
+    [-17, 17].forEach(function (d) {
+      var tx = x + d * s;
+      o += rect(tx - 5 * s, base - tall * 0.6, 10 * s, tall * 0.6, stone) + spire(tx, base - tall * 0.6, 5.5 * s, base - tall * 0.99, '#b5ac97') +
+        line(tx, base - tall * 0.92, tx, base - tall * 0.66, edge, 1.2) + line(tx, base - tall * 0.54, tx, base - tall * 0.42, edge, 2.4 * s) +
+        circle(tx, base - tall, 1.6 * s, '#d8b23c');
+    });
+    return o;
+  }
+
+  function karlskirche(x, base, tall, s) {
+    var cream = '#f0eadb', green = '#5c9b84', o = '', i;
+    o += rect(x - 30 * s, base - tall * 0.42, 60 * s, tall * 0.42, cream) + spire(x, base - tall * 0.42, 17 * s, base - tall * 0.52, '#dad2be') +
+      rect(x - 15 * s, base - tall * 0.62, 30 * s, tall * 0.2, cream);
+    for (i = -10; i <= 10; i += 6.6) o += line(x + i * s, base - tall * 0.59, x + i * s, base - tall * 0.5, '#8f8974', 2.4 * s);
+    o += filled('M' + n(x - 18 * s) + ' ' + n(base - tall * 0.62) + 'C' + n(x - 18 * s) + ' ' + n(base - tall * 0.91) + ' ' + n(x + 18 * s) + ' ' + n(base - tall * 0.91) + ' ' +
+      n(x + 18 * s) + ' ' + n(base - tall * 0.62) + 'Z', green);
+    o += rect(x - 4 * s, base - tall * 0.91, 8 * s, tall * 0.08, cream) + spire(x, base - tall * 0.91, 5 * s, base - tall, green) + circle(x, base - tall, 1.8 * s, '#d8b23c');
+    /* The two carved columns either side. */
+    [-39, 39].forEach(function (d) {
+      var cx = x + d * s, top = base - tall * 0.8;
+      o += rect(cx - 4 * s, top, 8 * s, base - top, cream);
+      for (i = top + 8; i < base; i += 8) o += line(cx - 4 * s, i, cx + 4 * s, i - 4, '#aba38d', 1.2);
+      o += rect(cx - 6 * s, top - 4, 12 * s, 5, '#cfc7b2') + spire(cx, top - 4, 4 * s, top - 12, green) + circle(cx, top - 13, 1.5 * s, '#d8b23c');
+    });
+    return o;
+  }
+
+  /* St. Stephen's: the steep tiled roof and the tall south tower. */
+  function stephansdom(x, base, tall, s) {
+    var stone = '#a79d8b', edge = '#6f675a', l = x - 46 * s, r = x + 17 * s, tx = x + 24 * s, o = '', i;
+    o += rect(l, base - tall * 0.3, r - l, tall * 0.3, stone) +
+      poly([[l, base - tall * 0.3], [l + 14 * s, base - tall * 0.58], [r - 7 * s, base - tall * 0.58], [r + 2 * s, base - tall * 0.3]], '#2e6a50');
+    ['#f0c64a', '#f4f1e8', '#20262b'].forEach(function (colour, k) {
+      var y = base - tall * (0.35 + k * 0.08), d = '', px, step = 0;
+      for (px = l + (6 + k * 3) * s; px <= r - (3 + k * 2) * s; px += 6 * s, step++) d += (step ? 'L' : 'M') + n(px) + ' ' + n(y - (step % 2 ? tall * 0.05 : 0));
+      o += path(d, colour, 2.2 * s);
+    });
+    o += rect(l - 4 * s, base - tall * 0.58, 10 * s, tall * 0.58, stone) + spire(l + s, base - tall * 0.58, 6 * s, base - tall * 0.69, '#5c9b84');
+    o += poly([[tx - 11 * s, base], [tx - 8 * s, base - tall * 0.5], [tx + 8 * s, base - tall * 0.5], [tx + 11 * s, base]], stone) +
+      spire(tx, base - tall * 0.5, 8 * s, base - tall * 0.98, '#8d8575');
+    [-8, 8].forEach(function (d) { o += spire(tx + d * s, base - tall * 0.46, 2.6 * s, base - tall * 0.65, edge); });
+    [-4.5, 4.5].forEach(function (d) { o += spire(tx + d * s, base - tall * 0.6, 2 * s, base - tall * 0.74, edge); });
+    for (i = 0.56; i < 0.92; i += 0.07) o += line(tx - 8 * s * (0.98 - i) / 0.48, base - tall * i, tx + 8 * s * (0.98 - i) / 0.48, base - tall * i, '#d6cfbf', 1);
+    for (i = 0.3; i < 0.46; i += 0.07) o += line(tx, base - tall * i, tx, base - tall * (i + 0.045), edge, 3 * s);
+    return o + line(tx, base - tall * 0.98, tx, base - tall, '#d8b23c', 2) + line(tx - 2.5 * s, base - tall * 0.99, tx + 2.5 * s, base - tall * 0.99, '#d8b23c', 1.5);
+  }
+
+  /* The Spittelau incinerator as Hundertwasser painted it, golden ball and all. */
+  function spittelau(x, base, tall, s) {
+    var o = rect(x - 22 * s, base - tall * 0.46, 40 * s, tall * 0.46, '#ece8de'), i, j;
+    o += rect(x - 22 * s, base - tall * 0.46, 13 * s, tall * 0.3, '#c8412f') + rect(x + 4 * s, base - tall * 0.34, 14 * s, tall * 0.34, '#e0a82e') +
+      rect(x - 9 * s, base - tall * 0.46, 13 * s, tall * 0.14, '#3d6fb0');
+    for (i = -18; i <= 12; i += 8) for (j = 0.1; j < 0.42; j += 0.1) o += rect(x + i * s, base - tall * (j + 0.04), 4 * s, tall * 0.045, '#2b3440');
+    o += rect(x + 6 * s, base - tall * 0.96, 7 * s, tall * 0.96, '#c3beb2') + circle(x + 9.5 * s, base - tall * 0.72, 10 * s, '#d8b23c') +
+      line(x - 0.2 * s, base - tall * 0.72, x + 19.2 * s, base - tall * 0.72, '#3d6fb0', 3 * s);
+    return o + rect(x + 4.5 * s, base - tall, 10 * s, tall * 0.045, '#c8412f');
+  }
+
+  /* The Danube Tower: a thin shaft, the saucer of its café and the red and white mast. */
+  function donauturm(x, base, tall, s) {
+    var pale = '#e4e1d8', o = poly([[x - 7 * s, base], [x - 2.6 * s, base - tall * 0.68], [x + 2.6 * s, base - tall * 0.68], [x + 7 * s, base]], pale), i;
+    o += rect(x - 13 * s, base - tall * 0.73, 26 * s, tall * 0.055, '#59636d', 'rx="' + n(4 * s) + '"') + rect(x - 10 * s, base - tall * 0.775, 20 * s, tall * 0.05, '#8fa7b6', 'rx="' + n(3 * s) + '"') +
+      rect(x - 6 * s, base - tall * 0.815, 12 * s, tall * 0.045, pale, 'rx="2"');
+    for (i = 0; i < 5; i++) o += line(x, base - tall * (0.815 + i * 0.037), x, base - tall * (0.852 + i * 0.037), i % 2 ? '#f4f1e8' : '#c8102e', 3 * s);
+    return o;
+  }
+
+  /* DC Tower, with its one rippled face. */
+  function dcTower(x, base, tall, s) {
+    var high = tall * 0.93, face = [[x - 12 * s, base]], i, o = rect(x - 12 * s, base - high, 25 * s, high, '#2c3a4c');
+    for (i = 0; i < 6; i++) face.push([x - (i % 2 ? 13 : 18) * s, base - high * (i + 0.5) / 6], [x - 12 * s, base - high * (i + 1) / 6]);
+    face.push([x - 2 * s, base - high], [x - 2 * s, base]);
+    o += poly(face, '#4c6178');
+    for (i = base - high + 6; i < base; i += 7) o += line(x - 11 * s, i, x + 12 * s, i, '#9fc0da', 0.8, 'opacity=".45"');
+    return o + line(x + 7 * s, base - high, x + 7 * s, base - tall, '#3a4048', 1.5);
+  }
+
+  /* The Riesenrad in the Prater: the wheel turns and its red wagons stay level. */
+  function riesenrad(el, cx, cy, r) {
+    var steel = '#4a525c', gw = r * 0.2, gh = r * 0.15, mid = r + 4, o = '', i, a;
+    for (i = 0; i < 30; i++) {
+      a = i / 30 * 6.2832;
+      var b = (i + 1) / 30 * 6.2832;
+      o += line(mid, mid, mid + Math.cos(a) * r, mid + Math.sin(a) * r, steel, i % 2 ? 0.6 : 1.3);
+      o += line(mid + Math.cos(a) * r, mid + Math.sin(a) * r, mid + Math.cos(b) * r * 0.9, mid + Math.sin(b) * r * 0.9, steel, 0.8);
+    }
+    o += circle(mid, mid, r, 'none', 'stroke="' + steel + '" stroke-width="2.6"') + circle(mid, mid, r * 0.9, 'none', 'stroke="' + steel + '" stroke-width="1.6"') +
+      circle(mid, mid, r * 0.09, '#c8102e') + circle(mid, mid, r * 0.035, '#f4f1e8');
+    var wheel = mover(el, cx - mid, cy - mid, mid * 2, mid * 2, o, '');
+    move(wheel, [{ transform: 'rotate(0deg)' }, { transform: 'rotate(360deg)' }], 70);
+    var wagon = rect(0, gh * 0.18, gw, gh * 0.82, '#b92d27', 'rx="' + n(gh * 0.18) + '"') + rect(gw * 0.06, 0, gw * 0.88, gh * 0.26, '#7d1f1b', 'rx="' + n(gh * 0.12) + '"') +
+      rect(gw * 0.1, gh * 0.36, gw * 0.8, gh * 0.3, '#f3e6c4') + line(gw * 0.37, gh * 0.36, gw * 0.37, gh * 0.66, '#b92d27', 1.2) + line(gw * 0.64, gh * 0.36, gw * 0.64, gh * 0.66, '#b92d27', 1.2);
+    function hung(angle) { return at(cx + Math.cos(angle) * r - gw / 2, cy + Math.sin(angle) * r - gh * 0.2); }
+    for (i = 0; i < 15; i++) {
+      var start = i / 15 * 6.2832, frames = [], k;
+      for (k = 0; k <= 36; k++) frames.push({ transform: hung(start + k / 36 * 6.2832) });
+      var car = mover(el, 0, 0, gw, gh, wagon, '');
+      car.style.transform = hung(start);
+      move(car, frames, 70);
+    }
+  }
+
   /* ---------- The folded roof, from above ---------- */
   function train(length, tall, body, stripe) {
     var s = rect(0, 0, length, tall, body, 'rx="' + n(tall * 0.4) + '"') + rect(0, tall * 0.62, length, tall * 0.16, stripe);
@@ -388,22 +512,34 @@
     return s;
   }
   function roof(el, w, h) {
-    var small = w < 700, i, x, ry = h * 0.5, deck = h * 0.76;
-    var s = '<defs><linearGradient id="co-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9cbe4"/><stop offset="1" stop-color="#e6eef2"/></linearGradient></defs>';
+    var small = w < 700, i, x, ry = h * 0.56, deck = h * 0.79;
+    var base = ry - 20, high = base - 7, u = Math.min(high / 150, w / (small ? 480 : 900));
+    var s = '<defs><linearGradient id="co-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9ec4e2"/><stop offset="1" stop-color="#eaf0f0"/></linearGradient></defs>';
     s += rect(0, 0, w, h, 'url(#co-sky)');
+    /* The Vienna Woods on the horizon. */
+    s += filled('M0 ' + n(ry) + 'V' + n(ry - high * 0.34) + 'Q' + n(w * 0.14) + ' ' + n(ry - high * 0.56) + ' ' + n(w * 0.3) + ' ' + n(ry - high * 0.3) +
+      'T' + n(w * 0.62) + ' ' + n(ry - high * 0.3) + 'T' + n(w) + ' ' + n(ry - high * 0.42) + 'V' + n(ry) + 'Z', '#b3c9c6');
+    /* [across, how tall of the sky, drawing]; a phone has room for only a few. */
+    (small
+      ? [[0.21, 0.96, stephansdom], [0.79, 0.9, dcTower], [0.93, 1, donauturm]]
+      : [[0.052, 0.8, rathaus], [0.15, 0.77, votiv], [0.27, 0.68, karlskirche], [0.43, 0.97, stephansdom], [0.745, 0.72, spittelau], [0.848, 1, donauturm], [0.94, 0.9, dcTower]]
+    ).forEach(function (m) { s += m[2](w * m[0], base, high * m[1], u); });
+    /* The wheel's supports; the wheel itself is drawn next. */
+    var wx = w * (small ? 0.54 : 0.61), wr = high * 0.45, wy = base - high + wr + 2;
+    [-0.62, -0.34, 0.34, 0.62].forEach(function (d) { s += line(wx, wy, wx + wr * d, ry, '#5a626c', Math.abs(d) > 0.5 ? 3.5 : 2.5); });
+    art(el, w, h, s);
+    riesenrad(el, wx, wy, wr);
+
+    /* The nearer rooftops, then what's under the station's roof. */
+    s = '';
     for (x = 0; x < w; x += 46) {
-      var low = 26 + ((x * 13) % 44);
-      s += rect(x, ry - low, 44, low, x % 92 ? '#d8d2c4' : '#c9c4b8') + rect(x, ry - low, 44, 6, x % 138 ? '#b4715c' : '#8f9296');
+      var low = 16 + ((x * 13) % 22);
+      s += rect(x, ry - low, 44, low, x % 92 ? '#d8d2c4' : '#c9c4b8') + rect(x, ry - low, 44, 5, x % 138 ? '#b4715c' : '#8f9296');
+      for (i = 8; i < 40; i += 11) s += rect(x + i, ry - low + 9, 4, 6, '#8e99a2');
     }
-    [[0.14, 0.44, 52, '#5d7486'], [0.24, 0.34, 46, '#b9c3c9'], [0.66, 0.4, 66, '#e2e4e2'], [0.8, 0.3, 40, '#8aa0ae'], [0.9, 0.36, 74, '#a8936c']].forEach(function (t, k) {
-      if (small && k % 2) return;
-      var tx = t[0] * w, th = t[1] * h, tw = small ? t[2] * 0.7 : t[2];
-      s += rect(tx, ry - th, tw, th, t[3]);
-      for (i = ry - th + 6; i < ry; i += 9) s += line(tx + 4, i, tx + tw - 4, i, '#ffffff', 1.4, 'opacity=".55"');
-    });
     s += rect(0, ry + 6, w, deck - ry - 6, '#3a4048');
     for (x = 30; x < w; x += 96) s += rect(x, ry + 10, 9, deck - ry - 10, '#cfd2d3');
-    var th = h * 0.085, long = small ? 240 : 420;
+    var th = h * 0.075, long = small ? 240 : 420;
     s += rect(0, ry + 30 + th, w, 3, '#8d949a');
     art(el, w, h, s);
 
