@@ -186,6 +186,7 @@
     });
     art(el, w, h, front);
     passers(el, [[4, -1, 0.2, 0.6], [7, 1, 0.62, 0.7]], h - 6, tall * 1.08, small);
+    C.walker(el, { family: 0, dir: 1, phase: 0.4, pace: 0.42, floor: h - 4, tall: tall * 1.14 });
   }
 
   /* ---------- The bakery and the coffee cart ---------- */
@@ -268,6 +269,7 @@
     if (!small) C.stand(el, { look: L[7], x: cx - cw / 2 - tall * 0.2, floor: yf + 4, tall: tall });
 
     passers(el, [[9, 1, 0.12, 0.52], [3, -1, 0.66, 0.6], [2, 1, 0.55, 0.45]], h - 4, tall * 1.04, small);
+    C.walker(el, { look: L[11], dog: 'dalmatian', dir: -1, phase: 0.42, pace: 0.58, floor: h - 2, tall: tall * 1.06 });
   }
 
   /* ---------- The sausage stand and the pretzel cart ---------- */
@@ -318,6 +320,7 @@
     if (!small) C.stand(el, { look: L[2], x: bx + bw / 2 + tall * 0.22, floor: yf + 4, tall: tall, flip: true });
 
     passers(el, [[0, -1, 0.3, 0.55], [7, 1, 0.8, 0.66], [5, -1, 0.82, 0.5]], h - 4, tall * 1.04, small);
+    C.walker(el, { family: 1, dir: 1, phase: 0.46, pace: 0.4, floor: h - 2, tall: tall * 1.06 });
   }
 
   /* ---------- The departure hall ---------- */
@@ -379,6 +382,7 @@
 
     hands(el, clockX, clockY, cr, '#22262c', 2);
     passers(el, [[4, 1, 0.14, 0.62], [6, -1, 0.5, 0.56], [1, 1, 0.82, 0.7]], h - 8, tall, small);
+    C.walker(el, { look: L[10], dog: 'dachshund', dir: -1, phase: 0.38, pace: 0.42, floor: h - 3, tall: tall * 1.08 });
   }
 
   /* ---------- Vienna beyond the station ---------- */
@@ -630,6 +634,7 @@
     if (!small) passers(el, [[7, 1, 0.45, 0.72], [6, -1, 0.62, 0.6], [4, -1, 0.9, 0.5]], yf + 14, tall * 1.06, false);
     C.stand(el, { look: L[5], x: small ? w * 0.2 : w * 0.3, floor: yf + 8, tall: tall });
     C.walker(el, { look: L[8], dir: 1, phase: 0.7, pace: 0.48, floor: h - 3, tall: tall * 1.1 });
+    C.walker(el, { look: L[12], dog: 'poodle', dir: -1, phase: 0.5, pace: 0.5, floor: h - 1, tall: tall * 1.18 });
   }
 
   setInterval(tick, 1000);
