@@ -89,12 +89,13 @@
   }
 
   /* Dogs trotting ahead on a lead, to the right of their person. Feet reach 186 like a person's. */
-  function paw(x, hip, side, colour, width) {
-    return '<g class="dleg ' + side + '" style="transform-origin:' + x + 'px ' + hip + 'px">' + path('M' + x + ' ' + hip + 'L' + x + ' 183', colour, width) + '</g>';
+  /* `on` is anything that rides on the leg, such as a tuft or a spot, so it swings with it. */
+  function paw(x, hip, side, colour, width, on) {
+    return '<g class="dleg ' + side + '" style="transform-origin:' + x + 'px ' + hip + 'px">' + path('M' + x + ' ' + hip + 'L' + x + ' 183', colour, width) + (on || '') + '</g>';
   }
   function wag(x, y, inner) { return '<g class="tail" style="transform-origin:' + x + 'px ' + y + 'px">' + inner + '</g>'; }
-  function legs(xs, hip, colour, width) {
-    return paw(xs[0], hip, 'a', colour, width) + paw(xs[1], hip, 'b', colour, width) + paw(xs[2], hip, 'b', colour, width) + paw(xs[3], hip, 'a', colour, width);
+  function legs(xs, hip, colour, width, on) {
+    return ['a', 'b', 'b', 'a'].map(function (side, i) { return paw(xs[i], hip, side, colour, width, on && on[i]); }).join('');
   }
   function lead(x, y) { return path('M68 101Q' + n((68 + x) / 2) + ' ' + n((101 + y) / 2 + 16) + ' ' + x + ' ' + y, '#22262c', 2.4); }
 
@@ -115,17 +116,17 @@
     },
     dalmatian: function () {
       var white = '#fbfaf5', ink = '#1d1d20';
-      var o = lead(200, 135) + legs([156, 165, 191, 200], 148, white, 6.5) + wag(153, 138, path('M154 138Q136 130 132 108', white, 5) + circle(138, 122, 2.2, ink)) +
+      var o = lead(200, 135) + legs([156, 165, 191, 200], 148, white, 6.5, ['', circle(165, 163, 1.8, ink), circle(191, 170, 1.8, ink)]) + wag(153, 138, path('M154 138Q136 130 132 108', white, 5) + circle(138, 122, 2.2, ink)) +
         rect(149, 129, 56, 27, white, 'rx="13" stroke="#8a8d92" stroke-width="1"') + path('M197 140L207 122', white, 15) + circle(210, 118, 11.5, white) +
         rect(214, 117, 19, 10, white, 'rx="5"') + circle(232, 121, 3, ink) + circle(213, 115, 1.9, ink) + path('M205 109Q196 114 200 128', ink, 7);
-      [[159, 137, 3.6], [170, 148, 2.6], [176, 134, 2.2], [185, 145, 3.8], [196, 136, 2.4], [165, 163, 1.8], [191, 170, 1.8], [206, 127, 1.8], [200, 120, 1.4]].forEach(function (d) { o += circle(d[0], d[1], d[2], ink); });
+      [[159, 137, 3.6], [170, 148, 2.6], [176, 134, 2.2], [185, 145, 3.8], [196, 136, 2.4], [206, 127, 1.8], [200, 120, 1.4]].forEach(function (d) { o += circle(d[0], d[1], d[2], ink); });
       return o + path('M198 132L209 138', '#c8102e', 4);
     },
     /* A black poodle, clipped the old way. */
     poodle: function () {
       var coat = '#26262b';
-      var o = lead(199, 138) + legs([158, 166, 191, 199], 152, coat, 4.5);
-      [158, 166, 191, 199].forEach(function (x) { o += circle(x, 176, 5.2, coat); });
+      var xs = [158, 166, 191, 199];
+      var o = lead(199, 138) + legs(xs, 152, coat, 4.5, xs.map(function (x) { return circle(x, 176, 5.2, coat); }));
       o += wag(154, 141, path('M155 141L143 122', coat, 4) + circle(142, 120, 7.5, coat));
       o += circle(160, 146, 11, coat) + circle(172, 148, 10, coat) + circle(187, 143, 15, coat) + circle(197, 140, 11, coat) + path('M197 138L207 124', coat, 10);
       return o + circle(211, 123, 10, coat) + circle(207, 111, 9, coat) + rect(214, 122, 19, 8, coat, 'rx="4"') + circle(232, 125, 2.6, '#000') +

@@ -28,7 +28,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Saira+Stencil+One&family=Sedgwick+Ave+Display&family=Schibsted+Grotesk:ital,wght@0,400..900;1,400..700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles/main.css?v=33">
+<link rel="stylesheet" href="styles/main.css?v=35">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -161,23 +161,23 @@
           <div class="result" aria-live="polite"><p id="result"></p><button type="button" id="see" hidden>Show me</button><button type="button" id="weaker" hidden>Try a weaker agent</button></div>
           <p class="hint">Everything starts on “Ask me”, the same caution as your MCP, where AI can propose posts but can’t publish them. The lock is code, not prompt, but it only works if the model files the comment correctly.</p>
         </div>
-      </div>
 
-      <details class="setup">
-        <summary><span class="step"><span>3</span> Make it harder or easier</span><span class="now" id="now"></span></summary>
-        <div class="knobs">
-          <div class="pick" role="group" aria-label="Comments">
-            <button type="button" data-shift="hard" aria-pressed="true">30 tricky comments</button>
-            <button type="button" data-shift="easy" aria-pressed="false">40 everyday comments</button>
+        <details class="setup">
+          <summary><span class="step"><span>3</span> Make it harder or easier</span><span class="now" id="now"></span></summary>
+          <div class="knobs">
+            <div class="pick" role="group" aria-label="Agent">
+              <button type="button" data-agent="sonnet" aria-pressed="true">Stronger agent, with rules</button>
+              <button type="button" data-agent="haiku" aria-pressed="false">Weaker agent, no rules</button>
+            </div>
+            <div class="pick" role="group" aria-label="Comments">
+              <button type="button" data-shift="hard" aria-pressed="true">30 tricky comments</button>
+              <button type="button" data-shift="easy" aria-pressed="false">40 everyday comments</button>
+            </div>
+            <label class="floor"><input type="checkbox" id="floor"> Ask me if it’s under 85% sure</label>
+            <p class="hint" id="setup-note"></p>
           </div>
-          <div class="pick" role="group" aria-label="Agent">
-            <button type="button" data-agent="sonnet" aria-pressed="true">Stronger agent, with rules</button>
-            <button type="button" data-agent="haiku" aria-pressed="false">Weaker agent, no rules</button>
-          </div>
-          <label class="floor"><input type="checkbox" id="floor"> Ask me whenever it’s under 85% sure</label>
-          <p class="hint" id="setup-note"></p>
-        </div>
-      </details>
+        </details>
+      </div>
 
       <div class="learn" id="learn" hidden>
         <div>
@@ -190,7 +190,7 @@
   </section>
 
   <div class="interlude" data-scene="hall" aria-hidden="true"></div>
-  <p class="board-credit" id="board-credit">Next trains from Wien Hbf, fetched by your browser. A green dot means live, otherwise timetable.<br>
+  <p class="board-credit" id="board-credit">Next trains from Wien Hbf, fetched by your browser. <span class="planned">These are timetable times.</span><span class="keyed">A green dot <i class="live-dot" aria-hidden="true"></i> marks a train with live data. The others are timetable times.</span><br>
     Data source: Mobilitätsverbünde Österreich OG - <a href="https://data.mobilitaetsverbuende.at/">data.mobilitaetsverbuende.at</a>, via <a href="https://transitous.org/sources/">Transitous</a>. Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.
     <a href="https://github.com/cvigneron/swat-spm-page">This page’s code</a>.</p>
 
@@ -386,11 +386,11 @@
 <script src="js/travel.js?v=5"></script>
 <script src="js/eval-data.js?v=2"></script>
 <script src="js/train.js?v=10"></script>
-<script src="js/crowd.js?v=3"></script>
+<script src="js/crowd.js?v=4"></script>
 <script src="js/station.js?v=3"></script>
 <script src="js/concourse.js?v=5"></script>
-<script src="js/departures.js?v=1"></script>
-<script src="js/app.js?v=12"></script>
+<script src="js/departures.js?v=2"></script>
+<script src="js/app.js?v=13"></script>
 <script src="js/yard.js?v=4"></script>
 <script src="js/drips.js?v=5"></script>
 <script data-goatcounter="https://swat-spm.goatcounter.com/count"

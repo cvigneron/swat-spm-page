@@ -227,6 +227,8 @@
   $('floor').checked = false;
   $('floor').addEventListener('change', function () { floor = this.checked; render(); count('floor ' + (floor ? 'on' : 'off')); });
   $('setup-note').textContent = NOTES[agent];
+  // Beside card 2 there is room to show card 3 open. On a phone it stays folded.
+  if (window.matchMedia('(min-width: 861px)').matches) $('agent').querySelector('.setup').open = true;
   render();
 
   /* ---------- Eval ---------- */

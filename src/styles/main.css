@@ -56,6 +56,9 @@ button:focus-visible, a:focus-visible, summary:focus-visible, input:focus-visibl
 /* Its room is kept while it's out of sight, so nothing jumps when the live trains arrive. */
 .board-credit { visibility: hidden; margin: 0; padding: 7px 16px 0; font-size: 12px; line-height: 1.45; color: var(--muted); text-align: center; }
 .board-credit.on { visibility: visible; }
+.board-credit .keyed, .board-credit.dotted .planned { display: none; }
+.board-credit.dotted .keyed { display: inline; }
+.live-dot { display: inline-block; width: 9px; height: 9px; border: 1px solid var(--ink); border-radius: 50%; background: #4be37a; }
 .actor { position: absolute; top: 0; left: 0; pointer-events: none; }
 .actor svg { position: absolute; top: 0; left: 0; display: block; width: 100%; height: 100%; overflow: visible; }
 .actor.flip svg { transform: scaleX(-1); }
@@ -177,7 +180,7 @@ main > section:not(.travel) { position: relative; padding: 72px 0; }
 .step { display: flex; gap: 10px; align-items: center; margin: 0; font: 400 21px/1.2 var(--stencil); text-transform: uppercase; }
 .step > span { display: grid; flex: none; width: 30px; height: 30px; place-items: center; border-radius: 50%; background: var(--ink); color: var(--yellow); font-size: 17px; }
 .how { margin: 8px 0 14px; font-size: 15px; }
-.setup { margin-top: 22px; border: 3px solid var(--ink); border-radius: 3px; background: var(--paper); }
+.setup { border: 3px solid var(--ink); border-radius: 3px; background: var(--paper); }
 .setup summary { display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: center; padding: 14px 16px; cursor: pointer; list-style: none; }
 .setup summary::-webkit-details-marker { display: none; }
 .setup summary::after { content: "+"; margin-left: auto; font: 400 28px/1 var(--stencil); }
@@ -191,7 +194,19 @@ main > section:not(.travel) { position: relative; padding: 72px 0; }
 .pick button[aria-pressed="true"] { background: var(--ink); color: #fff; }
 .floor { display: inline-flex; gap: 8px; align-items: center; min-height: 36px; font-size: 14px; font-weight: 700; }
 .floor input { width: 18px; height: 18px; accent-color: var(--ink); }
-.trial { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr); gap: 22px; margin-top: 22px; align-items: start; }
+/* Card 3 sits under card 1, beside the taller card 2. In one column they read 1, 2, 3. */
+.trial { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr); grid-template-rows: auto 1fr; gap: 22px; margin-top: 22px; align-items: start; }
+.trial > .queue { grid-area: 1 / 1; }
+.trial > .perms { grid-area: 1 / 2 / span 2; }
+.trial > .setup { grid-area: 2 / 1; }
+/* Compact, so that open it fills the gap and ends level with card 2. */
+.trial > .setup[open] { align-self: stretch; }
+.trial .setup[open] summary { padding: 10px 16px 8px; }
+.trial .setup[open] .now { display: none; }
+.trial .knobs { gap: 8px; padding-bottom: 10px; }
+.trial .knobs .pick button { min-height: 34px; padding: 3px 9px; font-size: 13px; }
+.trial .knobs .floor { gap: 6px; min-height: 34px; font-size: 13.5px; }
+.trial .knobs .hint { line-height: 1.4; }
 .perms, .queue { padding: 16px; }
 .perm { margin: 0; padding: 12px 0; border: 0; border-top: 2px dashed var(--line); }
 .perm legend, .perm p { float: left; width: 100%; margin: 0 0 8px; padding: 0; font-size: 15px; font-weight: 650; }
@@ -354,6 +369,8 @@ tbody th { white-space: nowrap; }
 /* ---------- Narrower screens ---------- */
 @media (max-width: 860px) {
   .trial, .learn, .cards3, .ninety, .misses { grid-template-columns: minmax(0, 1fr); }
+  .trial { grid-template-rows: none; }
+  .trial > .queue, .trial > .perms, .trial > .setup { grid-area: auto; }
 }
 @media (max-width: 780px) {
   .travel-grid { grid-template-columns: minmax(0, 1fr); }
