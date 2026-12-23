@@ -44,7 +44,8 @@
     var seen = {}, out = [];
     list.forEach(function (s) {
       var p = s.place || {}, due = Date.parse(p.scheduledDeparture || p.departure), to = tidy(s.headsign);
-      if (!due || !to || /^Wien Hbf/.test(to)) return;
+      /* Skips trains that end here: the feeds call that "Wien Hbf" or just "Hbf". */
+      if (!due || !to || /^(Wien )?Hbf\b/.test(to)) return;
       var t = { due: due, leaves: Date.parse(p.departure) || due, live: !!s.realTime, cancelled: !!s.cancelled,
         train: String(s.routeShortName || s.displayName || ''), to: to, platform: String(p.track || p.scheduledTrack || '') };
       var key = due + '|' + to, other = seen[key];
@@ -68,7 +69,9 @@
     if (rows.example === undefined) { rows.example = rows.innerHTML; rows.note = state.textContent; }
     var x = +rows.dataset.x, y = +rows.dataset.y, w = +rows.dataset.w, row = +rows.dataset.row, size = +rows.dataset.size;
     var roomy = w >= size * 32, trainAt = x + size * 6.4, toAt = x + size * (roomy ? 11.6 : 6.4);
-    var letters = Math.floor((x + w - 34 - toAt) / (size * 0.62)), fresh = now - got < 180000, s = '', dotted = false;
+    /* Destinations stop short of the longest platform name, such as 8A-B. */
+    var widest = Math.max.apply(null, next.map(function (t) { return (t.platform || '–').length; }));
+    var letters = Math.floor((x + w - 22 - size * 0.62 * Math.max(widest, 2) - toAt) / (size * 0.62)), fresh = now - got < 180000, s = '', dotted = false;
     next.forEach(function (t, k) {
       var line = y + row * (k + 1.85) + 2, late = Math.round((t.leaves - t.due) / 60000);
       var to = t.to.length > letters ? t.to.slice(0, letters - 1) + '…' : t.to;
@@ -78,7 +81,8 @@
       if (roomy) s += C.words(trainAt, line, size, safe(t.train.slice(0, 8)), '#c9d0ff');
       s += C.words(toAt, line, size, safe(to), t.cancelled ? '#8d929b' : '#f4f1e8', t.cancelled ? 'text-decoration="line-through"' : '');
       s += C.words(x + w - 14, line, size, safe(t.platform || '–'), '#ffd400', 'text-anchor="end"');
-      if (fresh && t.live && !t.cancelled) { dotted = true; s += C.circle(x + w - 14 - size * 2, line - size * 0.34, size * 0.22, '#4be37a'); }
+      /* The dot sits in the margin before the time, clear of every column. */
+      if (fresh && t.live && !t.cancelled) { dotted = true; s += C.circle(x + 6, line - size * 0.34, size * 0.22, '#4be37a'); }
     });
     rows.innerHTML = s;
     state.textContent = w >= size * 27 ? 'Wien Hbf · Vienna time' : 'Vienna time';
